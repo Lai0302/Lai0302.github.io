@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1050" width="1680" height="1050">
+  <defs>
+    <linearGradient id="bg02" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7FBF8"/>
+      <stop offset="100%" stop-color="#EDF5F0"/>
+    </linearGradient>
+    </defs>
+  <rect width="1680" height="1050" fill="#F7FBF8"/>
+  
+    <rect width="1680" height="56" fill="#F1F7F3"/>
+    <line x1="0" y1="56" x2="1680" y2="56" stroke="#DCE7DE" stroke-width="1.5"/>
+    <circle cx="32" cy="28" r="7" fill="#F87171"/>
+    <circle cx="56" cy="28" r="7" fill="#FBBF24"/>
+    <circle cx="80" cy="28" r="7" fill="#34D399"/>
+    <rect x="605" y="12" width="470" height="32" rx="16" fill="#FFFFFF" stroke="#DCE7DE" stroke-width="1.2"/>
+    <text x="840" y="33" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#64746B">github.com/Lai0302/cet6-study-workbench · 免费开源</text>
+    
+    <rect x="0" y="56" width="1680" height="994" fill="url(#bg02)"/>
+    <rect x="0" y="56" width="446" height="994" fill="#F3F8F4"/>
+    <line x1="446" y1="56" x2="446" y2="1050" stroke="#DCE7DE" stroke-width="1.5"/>
+
+    <text x="52" y="128" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="900" fill="#238255">CET6-WordFlow</text>
+    <text x="52" y="160" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" fill="#5E7367">免费无广告 · 2,158 核心词 · 锁屏磨耳朵</text>
+    <rect x="52" y="186" width="348" height="48" rx="12" fill="#FFFFFF" stroke="#CFE3D5" stroke-width="1.2"/>
+    <text x="74" y="216" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" fill="#238255">● 局域网配对码 482-915 · 手机进度已同步</text>
+    
+        <rect x="52" y="264" width="348" height="82" rx="16" fill="#FFFFFF" stroke="#DDE8DF" stroke-width="1.2"/>
+        <text x="74" y="298" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700" fill="#1B2A22">Unit 01 · 核心高频</text>
+        <text x="378" y="298" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#238255">100%</text>
+        <rect x="74" y="316" width="304" height="8" rx="4" fill="#E3ECE5"/>
+        <rect x="74" y="316" width="304" height="8" rx="4" fill="#2E9E6B"/>
+        
+        <rect x="52" y="366" width="348" height="82" rx="16" fill="#E7F6EE" stroke="#2E9E6B" stroke-width="2"/>
+        <text x="74" y="400" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700" fill="#1B2A22">Unit 02 · 认知与表达</text>
+        <text x="378" y="400" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#238255">92%</text>
+        <rect x="74" y="418" width="304" height="8" rx="4" fill="#E3ECE5"/>
+        <rect x="74" y="418" width="279" height="8" rx="4" fill="#2E9E6B"/>
+        
+        <rect x="52" y="468" width="348" height="82" rx="16" fill="#FFFFFF" stroke="#DDE8DF" stroke-width="1.2"/>
+        <text x="74" y="502" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700" fill="#1B2A22">Unit 03 · 社会与经济</text>
+        <text x="378" y="502" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#238255">84%</text>
+        <rect x="74" y="520" width="304" height="8" rx="4" fill="#E3ECE5"/>
+        <rect x="74" y="520" width="255" height="8" rx="4" fill="#2E9E6B"/>
+        
+        <rect x="52" y="570" width="348" height="82" rx="16" fill="#FFFFFF" stroke="#DDE8DF" stroke-width="1.2"/>
+        <text x="74" y="604" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700" fill="#1B2A22">Unit 04 · 科技与环境</text>
+        <text x="378" y="604" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#238255">68%</text>
+        <rect x="74" y="622" width="304" height="8" rx="4" fill="#E3ECE5"/>
+        <rect x="74" y="622" width="206" height="8" rx="4" fill="#2E9E6B"/>
+        
+        <rect x="52" y="672" width="348" height="82" rx="16" fill="#FFFFFF" stroke="#DDE8DF" stroke-width="1.2"/>
+        <text x="74" y="706" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700" fill="#1B2A22">Unit 05 · 学术与推理</text>
+        <text x="378" y="706" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#238255">45%</text>
+        <rect x="74" y="724" width="304" height="8" rx="4" fill="#E3ECE5"/>
+        <rect x="74" y="724" width="136" height="8" rx="4" fill="#2E9E6B"/>
+        
+
+    <rect x="52" y="810" width="348" height="170" rx="20" fill="#FFFFFF" stroke="#D8E6DC" stroke-width="1.5"/>
+    <text x="78" y="852" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700" fill="#1B2A22">今日艾宾浩斯待复习</text>
+    <text x="78" y="914" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="48" font-weight="800" fill="#2E9E6B">42 词</text>
+    <text x="78" y="952" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" fill="#63786C">按 1 / 2 / 4 / 7 / 15 天自动提醒回炉</text>
+
+    <!-- Main Word Card -->
+    <g transform="translate(504, 114)">
+      <rect width="1116" height="580" rx="28" fill="#FFFFFF" stroke="#DCE7DE" stroke-width="1.5"/>
+      <rect x="44" y="40" width="188" height="36" rx="18" fill="#E8F7EF" stroke="#B7E2CA" stroke-width="1"/>
+      <text x="138" y="64" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#1F7A50">PART 1 · 核心高频</text>
+      <text x="1072" y="65" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="18" fill="#6B7E72">0418 / 2,158</text>
+
+      <text x="44" y="182" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="84" font-weight="900" fill="#1B2A22">flourish</text>
+      <text x="44" y="234" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="24" fill="#2E9E6B">UK /ˈflʌr.ɪʃ/   ·   US /ˈflɝː.ɪʃ/</text>
+      <text x="44" y="296" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="700" fill="#2F4238">v. 繁荣，茂盛；茁壮成长，生机勃勃</text>
+
+      <rect x="44" y="338" width="1028" height="120" rx="18" fill="#F5FAF7" stroke="#DCE9E0" stroke-width="1.5"/>
+      <text x="72" y="384" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="600" fill="#1B2A22">“Good habits quietly compound until your everyday life begins to flourish.”</text>
+      <text x="72" y="426" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19.5" fill="#566B5F">生活例句：好习惯会默默复利，直到你的日常生活开始生机勃勃。</text>
+
+      <rect x="44" y="488" width="236" height="58" rx="29" fill="#FEF3EC" stroke="#F6CBB0" stroke-width="1.2"/>
+      <text x="162" y="524" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="700" fill="#C95924">有点模糊 · 回炉 [1]</text>
+      <rect x="300" y="488" width="248" height="58" rx="29" fill="#2E9E6B"/>
+      <text x="424" y="524" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="800" fill="#FFFFFF">已记住 · 下一词 [Space]</text>
+      <rect x="568" y="488" width="240" height="58" rx="29" fill="#F4F8F5" stroke="#D5E3D9" stroke-width="1.5"/>
+      <text x="688" y="524" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="600" fill="#2F4238">词根群记导图 [M]</text>
+    </g>
+
+    <!-- Audio Bar -->
+    <g transform="translate(504, 728)">
+      <rect width="1116" height="252" rx="26" fill="#FFFFFF" stroke="#DCE7DE" stroke-width="1.5"/>
+      <text x="44" y="54" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="800" fill="#1B2A22">磨耳朵 2.0 · 通勤散步也能自动听完一轮</text>
+      <text x="1072" y="54" text-anchor="end" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16.5" fill="#2E9E6B">10 单元乱序连播 · 断点记忆已开启</text>
+
+      <rect x="44" y="88" width="236" height="56" rx="14" fill="#E8F7EF" stroke="#2E9E6B" stroke-width="1.5"/>
+      <text x="162" y="123" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="700" fill="#1F7A50">1. 英音朗读</text>
+      <rect x="306" y="88" width="236" height="56" rx="14" fill="#F4F8F5"/>
+      <text x="424" y="123" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" fill="#465A4F">2. 美音对照</text>
+      <rect x="568" y="88" width="236" height="56" rx="14" fill="#F4F8F5"/>
+      <text x="686" y="123" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" fill="#465A4F">3. 中文自然语音</text>
+      <rect x="830" y="88" width="242" height="56" rx="14" fill="#F4F8F5"/>
+      <text x="951" y="123" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" fill="#465A4F">4. 生活场景例句</text>
+
+      <rect x="44" y="178" width="1028" height="10" rx="5" fill="#E6EFE8"/>
+      <rect x="44" y="178" width="640" height="10" rx="5" fill="#2E9E6B"/>
+      <text x="44" y="222" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15.5" fill="#63786C">Mac / Win / Android 开源免费下载 · GitHub Releases 一键更新</text>
+      <text x="1072" y="222" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15.5" fill="#238255">00:18 / 00:29</text>
+    </g>
+    
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 693 1500" width="693" height="1500">
+  <defs></defs>
+  <rect width="693" height="1500" fill="#F5FAFA"/>
+  
+    <text x="48" y="54" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#1B2A22">09:41</text>
+    <rect x="264" y="22" width="164" height="40" rx="20" fill="#1F2A24"/>
+    <rect x="599" y="36" width="42" height="20" rx="5" fill="none" stroke="#1B2A22" stroke-width="2.5"/>
+    <rect x="604" y="40" width="30" height="12" rx="2" fill="#1B2A22"/>
+    
+    <text x="44" y="138" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700" fill="#1F8A8A">QE 规则复核 · 防坑护栏</text>
+    <text x="44" y="192" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="900" fill="#1B2A22">人在回路 · 条款溯源</text>
+
+    <rect x="40" y="236" width="613" height="190" rx="28" fill="#E5F4F2" stroke="#AEDAD5" stroke-width="1.5"/>
+    <text x="74" y="294" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" fill="#187070">垂直案例：室内仓储 AMR 骨架</text>
+    <text x="74" y="370" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="56" font-weight="800" fill="#1B2A22">26 / 34</text>
+    <text x="306" y="366" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" fill="#3B5350">条中英双语规则已复核</text>
+
+    <rect x="40" y="458" width="613" height="236" rx="26" fill="#FFFFFF" stroke="#D8E8E6" stroke-width="1.5"/>
+    <text x="74" y="512" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" font-weight="700" fill="#1F8A8A">QR-AMR-01 · 已锁定</text>
+    <text x="74" y="564" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#1B2A22">安全雷达急停响应与防护区验证</text>
+    <text x="74" y="612" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" fill="#5D7270">来源清晰 · 重生成不覆盖人工修订</text>
+    <rect x="74" y="636" width="218" height="36" rx="18" fill="#E8F7EF"/>
+    <text x="183" y="661" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" fill="#238255">已派生至工厂 DOCX</text>
+
+    <rect x="40" y="724" width="613" height="250" rx="26" fill="#FFF7F1" stroke="#F4CFAF" stroke-width="1.5"/>
+    <text x="74" y="778" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" font-weight="700" fill="#D45D27">QR-AMR-08 · 护栏拦截</text>
+    <text x="74" y="830" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="700" fill="#1B2A22">BMS 限值待工程师确认</text>
+    <text x="74" y="878" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" fill="#6E5544">安全准则：未知参数绝不自动猜写</text>
+    <text x="74" y="920" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="700" fill="#D45D27">核对规格书后手动放行 →</text>
+
+    <rect x="40" y="1008" width="613" height="270" rx="26" fill="#FFFFFF" stroke="#D8E8E6" stroke-width="1.5"/>
+    <text x="74" y="1064" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="23" font-weight="800" fill="#1B2A22">同源导出保护清单</text>
+    <text x="74" y="1122" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="21" fill="#187070">✓ PS_Template.xlsm</text>
+    <text x="74" y="1174" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="21" fill="#3B82C4">✓ Factory_QC_Check.docx</text>
+    <text x="74" y="1226" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="21" fill="#E8713A">✓ Snapshot_Backup.json</text>
+
+    <rect x="40" y="1334" width="613" height="88" rx="44" fill="#1F8A8A"/>
+    <text x="346" y="1388" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">纯本地运行 · 守住企业数据边界</text>
+    
+</svg>

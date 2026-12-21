@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 693 1500" width="693" height="1500">
+  <defs>
+    <linearGradient id="corten" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9A4522"/>
+      <stop offset="50%" stop-color="#BC5C32"/>
+      <stop offset="100%" stop-color="#78341A"/>
+    </linearGradient>
+    </defs>
+  <rect width="693" height="1500" fill="#FAF9FD"/>
+  
+    <text x="48" y="54" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#1B2A22">09:41</text>
+    <rect x="264" y="22" width="164" height="40" rx="20" fill="#1F2A24"/>
+    <rect x="599" y="36" width="42" height="20" rx="5" fill="none" stroke="#1B2A22" stroke-width="2.5"/>
+    <rect x="604" y="40" width="30" height="12" rx="2" fill="#1B2A22"/>
+    
+    <text x="44" y="138" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700" fill="#7C63C9">只读查色模式 · ?ro=1</text>
+    <text x="44" y="192" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="900" fill="#1B2A22">标准色卡与限度样</text>
+
+    <rect x="40" y="232" width="613" height="390" rx="30" fill="#FFFFFF" stroke="#E4E0EE" stroke-width="1.5"/>
+    <rect x="68" y="260" width="557" height="190" rx="20" fill="#414950"/>
+    <rect x="92" y="284" width="160" height="38" rx="19" fill="rgba(255,255,255,0.9)"/>
+    <text x="172" y="310" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="18" font-weight="700" fill="#1B2A22">RAL 7016</text>
+    <text x="68" y="502" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="29" font-weight="800" fill="#1B2A22">无烟煤灰 · 户外喷粉铝框</text>
+    <text x="68" y="544" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600" fill="#7C63C9">光泽度 15±5 GU · ΔE2000 ≤ 0.8</text>
+    <text x="68" y="588" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" fill="#6A737C">ERP 色系：Grey · 三方封样已确认</text>
+
+    <rect x="40" y="654" width="613" height="310" rx="30" fill="#FFFFFF" stroke="#E4E0EE" stroke-width="1.5"/>
+    <text x="68" y="706" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#1B2A22">实木三档限度板（Limit Board）</text>
+    <rect x="68" y="736" width="175" height="150" rx="16" fill="#B27D54"/>
+    <rect x="259" y="736" width="175" height="150" rx="16" fill="#966844"/>
+    <rect x="450" y="736" width="175" height="150" rx="16" fill="#764F33"/>
+    <text x="155" y="928" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#5D646E">上限 Upper</text>
+    <text x="346" y="928" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700" fill="#7C63C9">标准 Std</text>
+    <text x="537" y="928" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#5D646E">下限 Lower</text>
+
+    <rect x="40" y="996" width="613" height="290" rx="30" fill="#FFF4F5" stroke="#F4C5CC" stroke-width="1.5"/>
+    <text x="72" y="1052" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#C44156">跨材质防呆预警触发</text>
+    <text x="72" y="1102" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" fill="#3B292D">检测到布艺物料误选涂装色卡 RAL</text>
+    <text x="72" y="1142" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#7A5A60">存在同色异谱风险，建议切换 Pantone TCX</text>
+    <rect x="72" y="1186" width="280" height="58" rx="29" fill="#7C63C9"/>
+    <text x="212" y="1222" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF">一键切换 TCX 体系</text>
+
+    <rect x="40" y="1330" width="613" height="92" rx="46" fill="#F1EDFA"/>
+    <text x="346" y="1386" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#654AB5">导出脱敏版供应商对色卡 (.pptx)</text>
+    
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 693 1500" width="693" height="1500">
+  <defs>
+    <linearGradient id="curveCoral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D95C6E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#D95C6E" stop-opacity="0.0"/>
+    </linearGradient>
+    </defs>
+  <rect width="693" height="1500" fill="#FFFBFB"/>
+  
+    <text x="48" y="54" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#1B2A22">09:41</text>
+    <rect x="264" y="22" width="164" height="40" rx="20" fill="#1F2A24"/>
+    <rect x="599" y="36" width="42" height="20" rx="5" fill="none" stroke="#1B2A22" stroke-width="2.5"/>
+    <rect x="604" y="40" width="30" height="12" rx="2" fill="#1B2A22"/>
+    
+    <text x="44" y="138" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700" fill="#C94A5C">SUPPLY CHAIN OR · 决策参考</text>
+    <text x="44" y="192" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="900" fill="#1B2A22">供应链反直觉模型</text>
+
+    <rect x="40" y="236" width="613" height="236" rx="28" fill="#FFF4F6" stroke="#F0C7CE" stroke-width="1.5"/>
+    <text x="74" y="294" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" font-weight="700" fill="#C94A5C">CASE 01 · 冷链交接时点</text>
+    <text x="74" y="366" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="56" font-weight="800" fill="#1B2A22">108 / 108</text>
+    <text x="74" y="424" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#5D4B4F">非线性腐败基准全部证优</text>
+
+    <rect x="40" y="504" width="613" height="236" rx="28" fill="#FFFFFF" stroke="#EFE1E3" stroke-width="1.5"/>
+    <text x="74" y="562" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" font-weight="700" fill="#D45D27">CASE 02 · 抽样扣款边界</text>
+    <text x="74" y="634" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="56" font-weight="800" fill="#1B2A22">-13.44%</text>
+    <text x="74" y="692" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#5D4B4F">同漏出预算净省 · 80,200 组整数规划</text>
+
+    <rect x="40" y="772" width="613" height="236" rx="28" fill="#FFFFFF" stroke="#EFE1E3" stroke-width="1.5"/>
+    <text x="74" y="830" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" font-weight="700" fill="#3B82C4">CASE 03 &amp; 顺丰杯 5.2</text>
+    <text x="74" y="902" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="52" font-weight="800" fill="#1B2A22">-21.84 pp</text>
+    <text x="74" y="960" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#5D4B4F">仓容鲁棒优化 + 快递淡旺季弹性池</text>
+
+    <rect x="40" y="1040" width="613" height="240" rx="28" fill="#FFFFFF" stroke="#EFE1E3" stroke-width="1.5"/>
+    <text x="74" y="1096" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="800" fill="#1B2A22">全套可复现代码与算例包</text>
+    <text x="74" y="1148" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" fill="#238255">✓ Python + HiGHS 开源求解</text>
+    <text x="74" y="1194" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" fill="#238255">✓ UCI / Olist 真实数据压力测试</text>
+    <text x="74" y="1240" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" fill="#238255">✓ 一页速览，5 分钟看懂结论</text>
+
+    <rect x="40" y="1334" width="613" height="88" rx="44" fill="#D95C6E"/>
+    <text x="346" y="1388" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">站内查看核心规律与决策启发</text>
+    
+</svg>

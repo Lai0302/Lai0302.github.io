@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1050" width="1680" height="1050">
+  <defs>
+    <linearGradient id="bg01" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F7F1E7"/>
+    </linearGradient>
+    <linearGradient id="apricot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E8713A"/>
+      <stop offset="100%" stop-color="#F2994A"/>
+    </linearGradient>
+    </defs>
+  <rect width="1680" height="1050" fill="#FFFDF9"/>
+  
+    <rect width="1680" height="56" fill="#FAF7F1"/>
+    <line x1="0" y1="56" x2="1680" y2="56" stroke="#EAE3D7" stroke-width="1.5"/>
+    <circle cx="32" cy="28" r="7" fill="#F87171"/>
+    <circle cx="56" cy="28" r="7" fill="#FBBF24"/>
+    <circle cx="80" cy="28" r="7" fill="#34D399"/>
+    <rect x="605" y="12" width="470" height="32" rx="16" fill="#FFFFFF" stroke="#EAE3D7" stroke-width="1.2"/>
+    <text x="840" y="33" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#64746B">budget · 3 分钟建立你的月度生活预算基线</text>
+    
+    <rect x="0" y="56" width="1680" height="994" fill="url(#bg01)"/>
+    <text x="80" y="136" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700" fill="#D45D27" letter-spacing="3">BUDGET BASELINE · 不必天天记账，先定好每月底线</text>
+    <text x="80" y="196" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="42" font-weight="900" fill="#1B2A22">钱花哪了 · 你的月度生活预算基线</text>
+    <rect x="1340" y="138" width="260" height="52" rx="26" fill="url(#apricot)"/>
+    <text x="1470" y="171" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">保存为本月对照基线</text>
+
+    <g transform="translate(80, 232)">
+      <rect width="360" height="128" rx="22" fill="#FFFFFF" stroke="#EAE2D6" stroke-width="1.5"/>
+      <text x="28" y="42" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#6E7E74">月度预算基线（含年缴折月）</text>
+      <text x="28" y="96" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="42" font-weight="800" fill="#1B2A22">¥5,750</text>
+      <rect x="240" y="64" width="96" height="30" rx="15" fill="#E9F7EF"/>
+      <text x="288" y="85" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700" fill="#238255">稳步节余</text>
+
+      <rect x="386" width="360" height="128" rx="22" fill="#FFFFFF" stroke="#EAE2D6" stroke-width="1.5"/>
+      <text x="414" y="42" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#6E7E74">全年生活总支出预估</text>
+      <text x="414" y="96" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="42" font-weight="800" fill="#1B2A22">¥69,000</text>
+
+      <rect x="772" width="360" height="128" rx="22" fill="#FFFFFF" stroke="#EAE2D6" stroke-width="1.5"/>
+      <text x="800" y="42" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#6E7E74">刚性必须 vs 弹性热爱</text>
+      <text x="800" y="96" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="42" font-weight="800" fill="#E8713A">67% : 33%</text>
+
+      <rect x="1158" width="362" height="128" rx="22" fill="#E9F7EF" stroke="#BFE6CF" stroke-width="1.5"/>
+      <text x="1186" y="42" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#236E4A">预计月度储蓄率 · 纯本地零上传</text>
+      <text x="1186" y="96" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="42" font-weight="800" fill="#1D7A4E">32.4%</text>
+      <text x="1352" y="92" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#3B8762">241 项测试验证</text>
+    </g>
+
+    <rect x="80" y="384" width="600" height="580" rx="24" fill="#FFFFFF" stroke="#EAE2D6" stroke-width="1.5"/>
+    
+        <text x="110" y="442" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="600" fill="#23332B">居住房租</text>
+        <text x="640" y="442" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" font-weight="700" fill="#1B2A22">¥2,200</text>
+        <rect x="110" y="456" width="530" height="13" rx="6.5" fill="#EFEAE1"/>
+        <rect x="110" y="456" width="494" height="13" rx="6.5" fill="#E8713A"/>
+        
+        <text x="110" y="518" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="600" fill="#23332B">三餐饮食</text>
+        <text x="640" y="518" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" font-weight="700" fill="#1B2A22">¥1,650</text>
+        <rect x="110" y="532" width="530" height="13" rx="6.5" fill="#EFEAE1"/>
+        <rect x="110" y="532" width="376" height="13" rx="6.5" fill="#F2994A"/>
+        
+        <text x="110" y="594" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="600" fill="#23332B">年缴折月池（7 项）</text>
+        <text x="640" y="594" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" font-weight="700" fill="#1B2A22">¥680</text>
+        <rect x="110" y="608" width="530" height="13" rx="6.5" fill="#EFEAE1"/>
+        <rect x="110" y="608" width="156" height="13" rx="6.5" fill="#2E9E6B"/>
+        
+        <text x="110" y="670" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="600" fill="#23332B">健身与兴趣热爱</text>
+        <text x="640" y="670" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" font-weight="700" fill="#1B2A22">¥520</text>
+        <rect x="110" y="684" width="530" height="13" rx="6.5" fill="#EFEAE1"/>
+        <rect x="110" y="684" width="116" height="13" rx="6.5" fill="#3B82C4"/>
+        
+        <text x="110" y="746" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="600" fill="#23332B">通勤交通</text>
+        <text x="640" y="746" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" font-weight="700" fill="#1B2A22">¥360</text>
+        <rect x="110" y="760" width="530" height="13" rx="6.5" fill="#EFEAE1"/>
+        <rect x="110" y="760" width="78" height="13" rx="6.5" fill="#7C63C9"/>
+        
+        <text x="110" y="822" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="600" fill="#23332B">日用与社交</text>
+        <text x="640" y="822" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" font-weight="700" fill="#1B2A22">¥340</text>
+        <rect x="110" y="836" width="530" height="13" rx="6.5" fill="#EFEAE1"/>
+        <rect x="110" y="836" width="78" height="13" rx="6.5" fill="#94A39B"/>
+        
+    <rect x="110" y="902" width="530" height="42" rx="12" fill="#FEF4EC"/>
+    <text x="130" y="929" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="600" fill="#C45322">较上月基线减少 ¥180，餐饮与日常开销都在舒服的节奏里</text>
+
+    <rect x="720" y="384" width="880" height="580" rx="24" fill="#FFFFFF" stroke="#EAE2D6" stroke-width="1.5"/>
+    <text x="760" y="438" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#1B2A22">7 项年缴大额显性化 · 让每月结余真正算数</text>
+    <text x="760" y="476" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" fill="#6E7E74">把一年掏一次腰包的钱平摊到每个月，不再年底突然觉得钱莫名其妙没了</text>
+    
+        <rect x="760" y="530" width="800" height="68" rx="16" fill="#FFFDF9" stroke="#E9E2D7" stroke-width="1.5"/>
+        <circle cx="794" cy="564" r="7" fill="#E8713A"/>
+        <text x="818" y="571" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="600" fill="#23332B">体检与基础保障</text>
+        <text x="1296" y="571" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" fill="#7A8A80">¥2,400 / 年</text>
+        <rect x="1326" y="546" width="212" height="36" rx="18" fill="#FEF1E8"/>
+        <text x="1432" y="570" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" fill="#D45D27">每月预留 ¥200</text>
+        
+        <rect x="760" y="616" width="800" height="68" rx="16" fill="#FFFDF9" stroke="#E9E2D7" stroke-width="1.5"/>
+        <circle cx="794" cy="650" r="7" fill="#E8713A"/>
+        <text x="818" y="657" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="600" fill="#23332B">春节回家与伴手礼</text>
+        <text x="1296" y="657" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" fill="#7A8A80">¥3,000 / 年</text>
+        <rect x="1326" y="632" width="212" height="36" rx="18" fill="#FEF1E8"/>
+        <text x="1432" y="656" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" fill="#D45D27">每月预留 ¥250</text>
+        
+        <rect x="760" y="702" width="800" height="68" rx="16" fill="#FFFDF9" stroke="#E9E2D7" stroke-width="1.5"/>
+        <circle cx="794" cy="736" r="7" fill="#E8713A"/>
+        <text x="818" y="743" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="600" fill="#23332B">换季衣物与数码更新</text>
+        <text x="1296" y="743" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" fill="#7A8A80">¥1,800 / 年</text>
+        <rect x="1326" y="718" width="212" height="36" rx="18" fill="#FEF1E8"/>
+        <text x="1432" y="742" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" fill="#D45D27">每月预留 ¥150</text>
+        
+        <rect x="760" y="788" width="800" height="68" rx="16" fill="#FFFDF9" stroke="#E9E2D7" stroke-width="1.5"/>
+        <circle cx="794" cy="822" r="7" fill="#E8713A"/>
+        <text x="818" y="829" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="600" fill="#23332B">学习资料与会员订阅</text>
+        <text x="1296" y="829" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" fill="#7A8A80">¥960 / 年</text>
+        <rect x="1326" y="804" width="212" height="36" rx="18" fill="#FEF1E8"/>
+        <text x="1432" y="828" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" fill="#D45D27">每月预留 ¥80</text>
+        
+    <rect x="760" y="886" width="800" height="54" rx="16" fill="#23332B"/>
+    <text x="792" y="920" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17.5" font-weight="600" fill="#F4F8F4">本月基线稳妥 · 预计今年能安心攒下自由备用金 ¥33,000+</text>
+    <text x="1528" y="920" text-anchor="end" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16.5" font-weight="700" fill="#F7B267">复制复盘摘要 →</text>
+    
+</svg>

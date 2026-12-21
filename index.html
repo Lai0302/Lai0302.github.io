@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>阿来爱生活 — 好用的工具，顺手的生活</title>
+  <meta name="description" content="阿来爱生活：分享可直接带走的免费生活工具、开源六级备考台、隐私本机办公箱与供应链防呆干货。一切行为，都是为了更好的生活。" />
+  <meta name="theme-color" content="#F8FAF6" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="阿来爱生活 — 一切行为，都是为了更好的生活" />
+  <meta property="og:description" content="实用生活工具、免费开源软件与供应链精益避坑锦囊——愿你在这里带走一点趁手的工具，把时间留给热爱的生活。" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "阿来",
+    "alternateName": "阿来爱生活",
+    "url": "https://lai0302.github.io/",
+    "description": "分享实用效率工具、免费开源学习软件与供应链精益防呆方法论。一切行为，都是为了更好的生活。",
+    "sameAs": [
+      "https://github.com/Lai0302"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Optional ?from= Return Bar -->
+  <div class="return-bar" id="returnBar" role="region" aria-label="来源提示">
+    <a class="ret-link" id="returnLink" href="#top">← 返回</a>
+    <button type="button" class="ret-close" id="returnClose" aria-label="关闭提示">×</button>
+  </div>
+
+  <!-- Fixed Frosted Spring Header -->
+  <header class="nav" role="banner">
+    <a class="brand" href="#top">
+      <img class="brand-mark" src="favicon.svg" alt="" width="26" height="26" />
+      <span id="brandName">阿来爱生活</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="站点导航"></nav>
+  </header>
+
+  <!-- Dynamic 3px Scroll Progress Bar -->
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+  <main>
+    <!-- Hero / Cover -->
+    <section class="cover" id="top">
+      <div class="cover-inner">
+        <div class="eyebrow" id="heroEyebrow">阿来爱生活 · 实用工具 × 精益方法 × 生活复利</div>
+        <h1 class="hero-title">
+          <span class="line-1" id="heroLine1">好用的工具，顺手的生活</span>
+          <span class="line-2" id="heroLine2">一切行为，都是为了更好的生活</span>
+        </h1>
+        <p class="hero-bio" id="heroBio"></p>
+        <div class="hero-pills" id="heroPills"></div>
+      </div>
+    </section>
+
+    <!-- 6 Sticky Showcases (Ordered by Direct Altruistic Value) -->
+    <div id="showcases" aria-label="实用工具与方法展厅"></div>
+
+    <!-- Actionable Guides & Free Takeaways (#updates) -->
+    <section class="section" id="updates" style="--ac:#E8713A">
+      <div class="section-inner">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">TOOLKIT &amp; GUIDES · 利他干货区</div>
+            <h2 class="sec-title">阿来锦囊：可以直接带走的方法与工具</h2>
+            <p class="sec-sub">不写只有自己看得懂的流水账。每一篇都尽量提炼成 3 分钟能看懂、拿去就能直接省时间的清单或免费工具。</p>
+          </div>
+          <div class="sec-badge">持续免费更新中</div>
+        </div>
+
+        <div class="filter-bar" id="filterBar" role="tablist" aria-label="锦囊分类筛选"></div>
+        <div class="updates-list" id="updatesList"></div>
+      </div>
+    </section>
+
+    <!-- Spring Now Section (#now) -->
+    <section class="section section-tint" id="now" style="--ac:#2E9E6B">
+      <div class="section-inner">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker">SPRING NOW · 近况与预告</div>
+            <h2 class="sec-title" id="nowTitle">春日近况：我正在打磨的新内容</h2>
+            <p class="sec-sub" id="nowSub"></p>
+          </div>
+          <div class="sec-badge" id="nowUpdated">更新于 2026 年 12 月</div>
+        </div>
+        <div class="now-grid" id="nowGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact & Side Experiments Footer -->
+  <footer class="end" id="me">
+    <div class="end-inner">
+      <h2 class="end-title" id="endTitle">交个朋友，一起把生活过顺手</h2>
+      <p class="end-quote" id="endQuote"></p>
+      <div class="links-row" id="contactLinks"></div>
+
+      <div class="lab">
+        <h3 class="lab-heading">其他实用小思路与方法沉淀</h3>
+        <div class="lab-grid" id="labGrid"></div>
+      </div>
+
+      <div class="legal">
+        <span id="legalLeft">© 2026 阿来爱生活</span>
+        <span id="legalRight">一切行为，都是为了更好的生活</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Scroll Cue (Hero) -->
+  <div class="cue" id="scrollCue">
+    <button type="button" class="cue-btn" id="cueBtn">
+      <span id="cueTitle">往下滑，挑一件用得上的工具</span>
+      <span class="cue-arrow" aria-hidden="true">↓</span>
+    </button>
+    <div class="cue-sub" id="cueSub"></div>
+  </div>
+
+  <!-- Floating Next Section Pill -->
+  <button type="button" class="next-pill" id="nextPill" aria-label="前往下一站">
+    <span class="n-label">下一站</span>
+    <span class="n-name" id="nextName">钱花哪了</span>
+    <span aria-hidden="true">↓</span>
+  </button>
+
+  <!-- Slide-Over Editorial Reader Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="drawerKicker">
+    <div class="drawer-head">
+      <div class="drawer-kicker" id="drawerKicker">DETAIL</div>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="关闭详情">×</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <script src="data/site-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

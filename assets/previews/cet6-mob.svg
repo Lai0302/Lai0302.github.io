@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 693 1500" width="693" height="1500">
+  <defs>
+    <linearGradient id="bg02" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7FBF8"/>
+      <stop offset="100%" stop-color="#EDF5F0"/>
+    </linearGradient>
+    </defs>
+  <rect width="693" height="1500" fill="#F4F9F5"/>
+  
+    <text x="48" y="54" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#1B2A22">09:41</text>
+    <rect x="264" y="22" width="164" height="40" rx="20" fill="#1F2A24"/>
+    <rect x="599" y="36" width="42" height="20" rx="5" fill="none" stroke="#1B2A22" stroke-width="2.5"/>
+    <rect x="604" y="40" width="30" height="12" rx="2" fill="#1B2A22"/>
+    
+    <text x="44" y="142" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="800" fill="#238255">CET6 · 磨耳朵 2.0</text>
+    <text x="649" y="142" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" fill="#6B7E72">开源免费</text>
+
+    <rect x="40" y="186" width="613" height="548" rx="34" fill="#FFFFFF" stroke="#DCE7DE" stroke-width="2"/>
+    <text x="346" y="264" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" fill="#2E9E6B">UNIT 02 · 0418 / 2,158</text>
+    <text x="346" y="388" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="82" font-weight="900" fill="#1B2A22">flourish</text>
+    <text x="346" y="452" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="25" fill="#5D7366">/ˈflʌr.ɪʃ/</text>
+    <text x="346" y="530" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="29" font-weight="700" fill="#2F4238">v. 繁荣；茁壮成长</text>
+    <rect x="76" y="580" width="541" height="114" rx="20" fill="#F4FAF6"/>
+    <text x="346" y="628" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#1B2A22">Good habits quietly compound</text>
+    <text x="346" y="666" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#5D7366">好习惯默默复利，让生活生机勃勃</text>
+
+    <rect x="40" y="774" width="613" height="320" rx="32" fill="#FFFFFF" stroke="#DCE7DE" stroke-width="1.5"/>
+    <text x="80" y="838" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="23" font-weight="700" fill="#1B2A22">锁屏后台连播 · 蓝牙耳机切词</text>
+    <text x="80" y="880" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" fill="#64786C">切微信或息屏不中断，下次打开自动断点续听</text>
+    <rect x="86" y="977" width="14" height="26" rx="7" fill="#2E9E6B"/><rect x="115" y="966" width="14" height="48" rx="7" fill="#2E9E6B"/><rect x="144" y="954" width="14" height="72" rx="7" fill="#2E9E6B"/><rect x="173" y="969" width="14" height="42" rx="7" fill="#2E9E6B"/><rect x="202" y="947" width="14" height="86" rx="7" fill="#2E9E6B"/><rect x="231" y="959" width="14" height="62" rx="7" fill="#2E9E6B"/><rect x="260" y="973" width="14" height="34" rx="7" fill="#2E9E6B"/><rect x="289" y="944" width="14" height="92" rx="7" fill="#2E9E6B"/><rect x="318" y="963" width="14" height="54" rx="7" fill="#2E9E6B"/><rect x="347" y="952" width="14" height="76" rx="7" fill="#2E9E6B"/><rect x="376" y="968" width="14" height="44" rx="7" fill="#2E9E6B"/><rect x="405" y="956" width="14" height="68" rx="7" fill="#DCE8DF"/><rect x="434" y="974" width="14" height="32" rx="7" fill="#DCE8DF"/><rect x="463" y="961" width="14" height="58" rx="7" fill="#DCE8DF"/><rect x="492" y="949" width="14" height="82" rx="7" fill="#DCE8DF"/><rect x="521" y="967" width="14" height="46" rx="7" fill="#DCE8DF"/><rect x="550" y="976" width="14" height="28" rx="7" fill="#DCE8DF"/><rect x="579" y="958" width="14" height="64" rx="7" fill="#DCE8DF"/>
+
+    <circle cx="346" cy="1232" r="66" fill="#2E9E6B"/>
+    <polygon points="330,1204 330,1260 378,1232" fill="#FFFFFF"/>
+    <circle cx="176" cy="1232" r="42" fill="#EAF4EE"/>
+    <text x="176" y="1242" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" fill="#238255">⏮</text>
+    <circle cx="516" cy="1232" r="42" fill="#EAF4EE"/>
+    <text x="516" y="1242" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" fill="#238255">⏭</text>
+
+    <rect x="40" y="1352" width="613" height="82" rx="22" fill="#E8F7EF"/>
+    <text x="346" y="1402" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="700" fill="#1F7A50">已对接 GitHub Releases · 支持一键更新</text>
+    
+</svg>

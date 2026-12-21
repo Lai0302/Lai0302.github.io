@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1050" width="1680" height="1050">
+  <defs></defs>
+  <rect width="1680" height="1050" fill="#F5FAFA"/>
+  
+    <rect width="1680" height="56" fill="#EFF7F6"/>
+    <line x1="0" y1="56" x2="1680" y2="56" stroke="#D6E8E6" stroke-width="1.5"/>
+    <circle cx="32" cy="28" r="7" fill="#F87171"/>
+    <circle cx="56" cy="28" r="7" fill="#FBBF24"/>
+    <circle cx="80" cy="28" r="7" fill="#34D399"/>
+    <rect x="605" y="12" width="470" height="32" rx="16" fill="#FFFFFF" stroke="#D6E8E6" stroke-width="1.2"/>
+    <text x="840" y="33" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#64746B">qe-workbench · 人在回路 PS/QR 编制防坑架构</text>
+    
+    <rect x="0" y="56" width="1680" height="994" fill="#F5FAFA"/>
+    <rect x="0" y="56" width="420" height="994" fill="#EEF6F5"/>
+    <line x1="420" y1="56" x2="420" y2="1050" stroke="#D6E8E6" stroke-width="1.5"/>
+    <text x="44" y="128" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="900" fill="#187070">QE 工作台 · 方法原型</text>
+    <text x="44" y="160" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#5D7270">给质量人的「AI 辅助但不越权」实践</text>
+
+    <g transform="translate(44, 206)">
+      <rect width="332" height="72" rx="14" fill="#E3F4F2" stroke="#1F8A8A" stroke-width="1.5"/>
+      <text x="24" y="34" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700" fill="#1B2A22">01. 产品事实与 BOM 骨架</text>
+      <text x="24" y="58" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#187070">垂直案例：室内仓储 AMR / AGV</text>
+
+      <rect y="94" width="332" height="72" rx="14" fill="#FFFFFF" stroke="#1F8A8A" stroke-width="1.5"/>
+      <text x="24" y="128" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700" fill="#1B2A22">02. 34 条双语候选规则匹配</text>
+      <text x="24" y="152" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#5D7270">来料 · 机电 · 安全 · 软件 · FAT/SAT</text>
+
+      <rect y="188" width="332" height="72" rx="14" fill="#FFFFFF" stroke="#D8E8E6" stroke-width="1.2"/>
+      <text x="24" y="222" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="600" fill="#3B4F4C">03. 人工复核与修订锁定</text>
+      <text x="24" y="246" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#6F8280">未知留空 · 重跑不覆盖</text>
+
+      <rect y="282" width="332" height="72" rx="14" fill="#FFFFFF" stroke="#D8E8E6" stroke-width="1.2"/>
+      <text x="24" y="316" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="600" fill="#3B4F4C">04. 兼容现有 Office 交付</text>
+      <text x="24" y="340" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#6F8280">.xlsm / .xlsx / 工厂检验 .docx</text>
+    </g>
+
+    <rect x="44" y="640" width="332" height="330" rx="20" fill="#FFFFFF" stroke="#D8E8E6" stroke-width="1.5"/>
+    <text x="70" y="684" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="800" fill="#1B2A22">高风险场景防坑 4 准则</text>
+    <text x="70" y="728" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#187070">● 未知参数一律留空，拒绝瞎猜</text>
+    <text x="70" y="768" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#187070">● 法规与缺陷等级必须人工签认</text>
+    <text x="70" y="808" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#187070">● 纯离线本地运行，守住资料红线</text>
+    <text x="70" y="848" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#187070">● 顺应 Excel 习惯，降低推行阻力</text>
+    <rect x="70" y="892" width="280" height="48" rx="12" fill="#EAF5F4"/>
+    <text x="210" y="922" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14.5" font-weight="700" fill="#187070">React + TypeScript + IndexedDB</text>
+
+    <text x="468" y="132" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" fill="#1F8A8A" letter-spacing="3">HUMAN-IN-THE-LOOP · 工程质量文档协同架构</text>
+    <text x="468" y="186" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="900" fill="#1B2A22">质量工程师小助手 · PS / QR 复核台</text>
+
+    <rect x="468" y="218" width="750" height="62" rx="14" fill="#FFFFFF" stroke="#D8E8E6" stroke-width="1.2"/>
+    <text x="498" y="256" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#3B4F4C">当前复核：26 / 34 条已确认 · 7 条工程师修订已加锁保护 · 1 条待填实测限值</text>
+
+    
+        <rect x="468" y="304" width="750" height="124" rx="18" fill="#FFFFFF" stroke="#D8E8E6" stroke-width="1.5"/>
+        <text x="498" y="346" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" font-weight="700" fill="#1F8A8A">QR-AMR-01</text>
+        <rect x="1032" y="322" width="160" height="32" rx="16" fill="#2E9E6B" fill-opacity="0.14"/>
+        <text x="1112" y="344" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#2E9E6B">已人工确认</text>
+        <text x="498" y="380" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="700" fill="#1B2A22">安全激光雷达急停响应与防护区验证</text>
+        <text x="498" y="410" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#5D7270">来源清晰 · 对应 ISO 3691-4 候选条款</text>
+        
+        <rect x="468" y="448" width="750" height="124" rx="18" fill="#FFFFFF" stroke="#D8E8E6" stroke-width="1.5"/>
+        <text x="498" y="490" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" font-weight="700" fill="#1F8A8A">QR-AMR-08</text>
+        <rect x="1032" y="466" width="160" height="32" rx="16" fill="#E8713A" fill-opacity="0.14"/>
+        <text x="1112" y="488" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#E8713A">待 QE 复核</text>
+        <text x="498" y="524" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="700" fill="#1B2A22">电池包 BMS 保护限值与运输安全证据</text>
+        <text x="498" y="554" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#5D7270">防呆护栏：未知限值绝不自动猜写</text>
+        
+        <rect x="468" y="592" width="750" height="124" rx="18" fill="#FFFFFF" stroke="#D8E8E6" stroke-width="1.5"/>
+        <text x="498" y="634" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" font-weight="700" fill="#1F8A8A">QR-AMR-14</text>
+        <rect x="1032" y="610" width="160" height="32" rx="16" fill="#1F8A8A" fill-opacity="0.14"/>
+        <text x="1112" y="632" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#1F8A8A">工程师已修订</text>
+        <text x="498" y="668" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="700" fill="#1B2A22">减速器背隙与电机温升 FAT 抽检记录</text>
+        <text x="498" y="698" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#5D7270">修改已加锁 · 重新匹配不会静默覆盖</text>
+        
+        <rect x="468" y="736" width="750" height="124" rx="18" fill="#FFFFFF" stroke="#D8E8E6" stroke-width="1.5"/>
+        <text x="498" y="778" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" font-weight="700" fill="#1F8A8A">QR-AMR-23</text>
+        <rect x="1032" y="754" width="160" height="32" rx="16" fill="#2E9E6B" fill-opacity="0.14"/>
+        <text x="1112" y="776" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#2E9E6B">已人工确认</text>
+        <text x="498" y="812" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="700" fill="#1B2A22">包装跌落与运输防潮标签核验</text>
+        <text x="498" y="842" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#5D7270">已同源派生至工厂检验清单 DOCX</text>
+        
+
+    <rect x="1248" y="114" width="380" height="866" rx="22" fill="#FFFFFF" stroke="#D8E8E6" stroke-width="1.5"/>
+    <text x="1278" y="166" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="800" fill="#1B2A22">条款溯源与同源导出</text>
+    <rect x="1278" y="196" width="320" height="210" rx="16" fill="#F4FAFA" stroke="#D6E8E6" stroke-width="1.2"/>
+    <text x="1302" y="232" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#1F8A8A">TRACE_ID: QR-AMR-14</text>
+    <text x="1302" y="268" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#1B2A22">适用条件：传动总成 + 室内高负载</text>
+    <text x="1302" y="302" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#5D7270">状态：QE_MODIFIED_LOCKED</text>
+    <text x="1302" y="336" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#5D7270">缺陷等级：保留人工裁决</text>
+    <text x="1302" y="370" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700" fill="#238255">保护锁：重生成不覆盖人工内容</text>
+
+    <text x="1278" y="458" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="700" fill="#1B2A22">一份底稿，多端同源交付</text>
+    <rect x="1278" y="482" width="320" height="86" rx="14" fill="#F4FAFA" stroke="#DCECEB" stroke-width="1"/>
+    <text x="1302" y="518" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" font-weight="700" fill="#187070">PS_Template.xlsm</text>
+    <text x="1302" y="548" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#5D7270">保留原模板宏与字段映射护栏</text>
+
+    <rect x="1278" y="586" width="320" height="86" rx="14" fill="#F4FAFA" stroke="#DCECEB" stroke-width="1"/>
+    <text x="1302" y="622" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" font-weight="700" fill="#3B82C4">Factory_QC_Check.docx</text>
+    <text x="1302" y="652" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#5D7270">工程 QR 自动派生工厂检验清单</text>
+
+    <rect x="1278" y="690" width="320" height="86" rx="14" fill="#F4FAFA" stroke="#DCECEB" stroke-width="1"/>
+    <text x="1302" y="726" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" font-weight="700" fill="#E8713A">Local_Backup.json</text>
+    <text x="1302" y="756" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#5D7270">完整离线备份与版本迁移</text>
+
+    <rect x="1278" y="886" width="320" height="60" rx="30" fill="#1F8A8A"/>
+    <text x="1438" y="923" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="800" fill="#FFFFFF">复核通过 · 导出同源交付</text>
+    
+</svg>

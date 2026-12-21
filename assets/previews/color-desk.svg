@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1050" width="1680" height="1050">
+  <defs>
+    <linearGradient id="corten" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9A4522"/>
+      <stop offset="50%" stop-color="#BC5C32"/>
+      <stop offset="100%" stop-color="#78341A"/>
+    </linearGradient>
+    </defs>
+  <rect width="1680" height="1050" fill="#FAF9FD"/>
+  
+    <rect width="1680" height="56" fill="#F8F6FC"/>
+    <line x1="0" y1="56" x2="1680" y2="56" stroke="#E5E0F0" stroke-width="1.5"/>
+    <circle cx="32" cy="28" r="7" fill="#F87171"/>
+    <circle cx="56" cy="28" r="7" fill="#FBBF24"/>
+    <circle cx="80" cy="28" r="7" fill="#34D399"/>
+    <rect x="605" y="12" width="470" height="32" rx="16" fill="#FFFFFF" stroke="#E5E0F0" stroke-width="1.2"/>
+    <text x="840" y="33" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#64746B">color-qc · 跨境多材质标准色库与防呆方法（脱敏）</text>
+    
+    <rect x="0" y="56" width="1680" height="994" fill="#FAF9FD"/>
+    <text x="64" y="128" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" fill="#7C63C9" letter-spacing="3">COLOUR GOVERNANCE PLAYBOOK · 制造与跨境供应链通用防呆方案</text>
+    <text x="64" y="182" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="40" font-weight="900" fill="#1B2A22">多材质标准色库与 SKU 色名防呆治理</text>
+    <rect x="1286" y="130" width="154" height="44" rx="22" fill="#F1EDFA" stroke="#7C63C9" stroke-width="1.5"/>
+    <text x="1363" y="158" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#654AB5">SSE 实时协同</text>
+    <rect x="1456" y="130" width="160" height="44" rx="22" fill="#7C63C9"/>
+    <text x="1536" y="158" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">导出对色卡 PPT</text>
+
+    
+        <rect x="64" y="248" width="318" height="256" rx="20" fill="#FFFFFF" stroke="#E4E0EE" stroke-width="1.5"/>
+        <rect x="80" y="264" width="286" height="128" rx="14" fill="#414950"/>
+        <rect x="92" y="276" width="118" height="28" rx="14" fill="rgba(255,255,255,0.88)"/>
+        <text x="151" y="295" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700" fill="#2A2438">涂装 Master</text>
+        <text x="84" y="426" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="22" font-weight="800" fill="#1B2A22">RAL 7016</text>
+        <text x="84" y="456" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#5D646E">无烟煤灰 · 喷粉铝框</text>
+        <text x="84" y="484" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700" fill="#7C63C9">ΔE ≤ 0.8</text>
+        
+        <rect x="404" y="248" width="318" height="256" rx="20" fill="#FFFFFF" stroke="#E4E0EE" stroke-width="1.5"/>
+        <rect x="420" y="264" width="286" height="128" rx="14" fill="#D4C6B0"/>
+        <rect x="432" y="276" width="118" height="28" rx="14" fill="rgba(255,255,255,0.88)"/>
+        <text x="491" y="295" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700" fill="#2A2438">纺织 TCX</text>
+        <text x="424" y="426" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="22" font-weight="800" fill="#1B2A22">TCX 14-1118</text>
+        <text x="424" y="456" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#5D646E">沙丘暖米 · 户外布艺</text>
+        <text x="424" y="484" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700" fill="#7C63C9">耐日晒 ≥ 6级</text>
+        
+        <rect x="744" y="248" width="318" height="256" rx="20" fill="#FFFFFF" stroke="#E4E0EE" stroke-width="1.5"/>
+        <rect x="760" y="264" width="286" height="128" rx="14" fill="#966844"/>
+        <rect x="772" y="276" width="118" height="28" rx="14" fill="rgba(255,255,255,0.88)"/>
+        <text x="831" y="295" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700" fill="#2A2438">Limit Board</text>
+        <text x="764" y="426" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="22" font-weight="800" fill="#1B2A22">WD-AC03</text>
+        <text x="764" y="456" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#5D646E">洋槐实木 · 三档限度板</text>
+        <text x="764" y="484" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700" fill="#7C63C9">上/标/下三样</text>
+        
+        <rect x="64" y="528" width="318" height="256" rx="20" fill="#FFFFFF" stroke="#E4E0EE" stroke-width="1.5"/>
+        <rect x="80" y="544" width="286" height="128" rx="14" fill="url(#corten)"/>
+        <rect x="92" y="556" width="118" height="28" rx="14" fill="rgba(255,255,255,0.88)"/>
+        <text x="151" y="575" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700" fill="#2A2438">Special Metal</text>
+        <text x="84" y="706" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="22" font-weight="800" fill="#1B2A22">MT-CR01</text>
+        <text x="84" y="736" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#5D646E">耐候钢 · 自然锈蚀</text>
+        <text x="84" y="764" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700" fill="#7C63C9">三段锈斑样</text>
+        
+        <rect x="404" y="528" width="318" height="256" rx="20" fill="#FFFFFF" stroke="#E4E0EE" stroke-width="1.5"/>
+        <rect x="420" y="544" width="286" height="128" rx="14" fill="#25282C"/>
+        <rect x="432" y="556" width="118" height="28" rx="14" fill="rgba(255,255,255,0.88)"/>
+        <text x="491" y="575" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700" fill="#2A2438">涂装 Master</text>
+        <text x="424" y="706" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="22" font-weight="800" fill="#1B2A22">RAL 9005</text>
+        <text x="424" y="736" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#5D646E">哑光深黑 · 喷粉钢件</text>
+        <text x="424" y="764" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700" fill="#7C63C9">光泽 15±5 GU</text>
+        
+        <rect x="744" y="528" width="318" height="256" rx="20" fill="#FFFFFF" stroke="#E4E0EE" stroke-width="1.5"/>
+        <rect x="760" y="544" width="286" height="128" rx="14" fill="#69785A"/>
+        <rect x="772" y="556" width="118" height="28" rx="14" fill="rgba(255,255,255,0.88)"/>
+        <text x="831" y="575" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="700" fill="#2A2438">纺织 TCX</text>
+        <text x="764" y="706" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="22" font-weight="800" fill="#1B2A22">TCX 18-0312</text>
+        <text x="764" y="736" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" fill="#5D646E">苔藓嫩绿 · 防泼水布</text>
+        <text x="764" y="764" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700" fill="#7C63C9">GSM 260g</text>
+        
+
+    <rect x="64" y="820" width="998" height="176" rx="22" fill="#FFFFFF" stroke="#E4E0EE" stroke-width="1.5"/>
+    <text x="94" y="864" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700" fill="#1B2A22">跨材质同框协调预览 · 一眼看清金属、实木与布艺是否搭调</text>
+    <rect x="94" y="886" width="210" height="84" rx="12" fill="#414950"/>
+    <rect x="320" y="886" width="130" height="84" rx="12" fill="#B27D54"/>
+    <rect x="456" y="886" width="130" height="84" rx="12" fill="#966844"/>
+    <rect x="592" y="886" width="130" height="84" rx="12" fill="#764F33"/>
+    <rect x="738" y="886" width="294" height="84" rx="12" fill="#D4C6B0"/>
+    <text x="199" y="936" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#FFFFFF">RAL 7016</text>
+    <text x="521" y="936" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">上 / 标 / 下限度样</text>
+    <text x="885" y="936" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#2A2438">TCX 14-1118</text>
+
+    <rect x="1096" y="248" width="526" height="748" rx="24" fill="#FFFFFF" stroke="#E4E0EE" stroke-width="1.5"/>
+    <text x="1126" y="298" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="800" fill="#1B2A22">上架色名批量防呆体检</text>
+    
+        <rect x="1126" y="330" width="466" height="90" rx="14" fill="#FAF9FD" stroke="#E5E1F0" stroke-width="1.2"/>
+        <text x="1148" y="364" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="16" font-weight="700" fill="#1B2A22">SKU-G1042</text>
+        <rect x="1508" y="344" width="66" height="26" rx="13" fill="#2E9E6B"/>
+        <text x="1541" y="362" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">通过</text>
+        <text x="1148" y="389" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#6F7482">antracietkleurig staal</text>
+        <text x="1148" y="410" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#6A50B8">→ RAL 7016 · Grey</text>
+        
+        <rect x="1126" y="440" width="466" height="90" rx="14" fill="#FAF9FD" stroke="#E5E1F0" stroke-width="1.2"/>
+        <text x="1148" y="474" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="16" font-weight="700" fill="#1B2A22">SKU-G2088</text>
+        <rect x="1508" y="454" width="66" height="26" rx="13" fill="#D95C6E"/>
+        <text x="1541" y="472" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">预警</text>
+        <text x="1148" y="499" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#6F7482">cortenstaal → Black</text>
+        <text x="1148" y="520" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#6A50B8">→ 防呆拦截：改 Multi</text>
+        
+        <rect x="1126" y="550" width="466" height="90" rx="14" fill="#FAF9FD" stroke="#E5E1F0" stroke-width="1.2"/>
+        <text x="1148" y="584" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="16" font-weight="700" fill="#1B2A22">SKU-T0519</text>
+        <rect x="1508" y="564" width="66" height="26" rx="13" fill="#E8713A"/>
+        <text x="1541" y="582" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">修正</text>
+        <text x="1148" y="609" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#6F7482">Zwart_and_cream</text>
+        <text x="1148" y="630" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#6A50B8">→ 双拼色名已规范</text>
+        
+        <rect x="1126" y="660" width="466" height="90" rx="14" fill="#FAF9FD" stroke="#E5E1F0" stroke-width="1.2"/>
+        <text x="1148" y="694" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="16" font-weight="700" fill="#1B2A22">SKU-W3310</text>
+        <rect x="1508" y="674" width="66" height="26" rx="13" fill="#2E9E6B"/>
+        <text x="1541" y="692" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">通过</text>
+        <text x="1148" y="719" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#6F7482">massief acaciahout</text>
+        <text x="1148" y="740" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#6A50B8">→ WD-AC03 · Wood</text>
+        
+    <rect x="1126" y="788" width="466" height="176" rx="16" fill="#F4F1FA" stroke="#DCD5EE" stroke-width="1.5"/>
+    <text x="1152" y="828" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700" fill="#654AB5">测色仪 CSV 一键解析 · Lab / ΔE</text>
+    <text x="1152" y="870" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="22" font-weight="700" fill="#1B2A22">L* 36.42  a* -0.85  b* -2.14</text>
+    <text x="1152" y="910" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="17" font-weight="700" fill="#238255">ΔE2000 = 0.54 (PASS · 限值 ≤ 0.80)</text>
+    <text x="1152" y="942" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#686478">支持 ?ro=1 只读查色链接，买手/采购/品控同步查色</text>
+    
+</svg>

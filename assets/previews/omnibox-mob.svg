@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 693 1500" width="693" height="1500">
+  <defs></defs>
+  <rect width="693" height="1500" fill="#F6FAFE"/>
+  
+    <text x="48" y="54" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#1B2A22">09:41</text>
+    <rect x="264" y="22" width="164" height="40" rx="20" fill="#1F2A24"/>
+    <rect x="599" y="36" width="42" height="20" rx="5" fill="none" stroke="#1B2A22" stroke-width="2.5"/>
+    <rect x="604" y="40" width="30" height="12" rx="2" fill="#1B2A22"/>
+    
+    <text x="44" y="138" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700" fill="#3B82C4">LOCAL OMNIBOX</text>
+    <text x="44" y="192" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="900" fill="#1B2A22">5 合 1 隐私办公箱</text>
+
+    <rect x="40" y="238" width="613" height="220" rx="28" fill="#EBF4FC" stroke="#B6D3EE" stroke-width="1.5"/>
+    <text x="74" y="294" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#2B6CA3">纯本机执行 · 零云端上传</text>
+    <text x="74" y="366" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="56" font-weight="800" fill="#1B2A22">0 字节外传</text>
+    <text x="74" y="420" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" fill="#526778">断网可用 · 每次整理均可一键撤销恢复</text>
+
+    <rect x="40" y="490" width="296" height="210" rx="24" fill="#FFFFFF" stroke="#DCE6F0" stroke-width="1.5"/>
+    <text x="68" y="544" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" fill="#3B82C4">01 · FILE</text>
+    <text x="68" y="594" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="800" fill="#1B2A22">原子文件整理</text>
+    <text x="68" y="642" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#647787">去重隔离与撤销</text>
+
+    <rect x="357" y="490" width="296" height="210" rx="24" fill="#FFFFFF" stroke="#DCE6F0" stroke-width="1.5"/>
+    <text x="385" y="544" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" fill="#2E9E6B">02 · SHEET</text>
+    <text x="385" y="594" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="800" fill="#1B2A22">双表主键 Diff</text>
+    <text x="385" y="642" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#647787">高亮差异导出</text>
+
+    <rect x="40" y="724" width="296" height="210" rx="24" fill="#FFFFFF" stroke="#DCE6F0" stroke-width="1.5"/>
+    <text x="68" y="778" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" fill="#E8713A">03 · DOCS</text>
+    <text x="68" y="828" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="800" fill="#1B2A22">文档体检净化</text>
+    <text x="68" y="876" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#647787">Word / PPTX 清理</text>
+
+    <rect x="357" y="724" width="296" height="210" rx="24" fill="#FFFFFF" stroke="#DCE6F0" stroke-width="1.5"/>
+    <text x="385" y="778" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" fill="#7C63C9">04 · ZIP</text>
+    <text x="385" y="828" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="800" fill="#1B2A22">打包哈希验签</text>
+    <text x="385" y="876" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#647787">整包一致性核对</text>
+
+    <rect x="40" y="968" width="613" height="314" rx="26" fill="#FFFFFF" stroke="#DCE6F0" stroke-width="1.5"/>
+    <text x="74" y="1024" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="23" font-weight="800" fill="#1B2A22">事务撤销日志 (undo_log.json)</text>
+    <text x="74" y="1082" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" fill="#3B82C4">TX_9F2A · 整理 84 文件 · 隔离 6 重复</text>
+    <text x="74" y="1136" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" fill="#2E9E6B">TX_8C11 · 压缩 32 张图 · 体积 -71%</text>
+    <text x="74" y="1190" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" fill="#E8713A">TX_7B04 · 双表比对 · 标出 38 处差异</text>
+    <text x="74" y="1244" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#647787">任意历史记录均支持安全冲突检测后还原</text>
+
+    <rect x="40" y="1334" width="613" height="88" rx="44" fill="#3B82C4"/>
+    <text x="346" y="1388" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Mac / Windows 双端离线即用</text>
+    
+</svg>

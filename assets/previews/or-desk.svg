@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1050" width="1680" height="1050">
+  <defs>
+    <linearGradient id="curveCoral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D95C6E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#D95C6E" stop-opacity="0.0"/>
+    </linearGradient>
+    </defs>
+  <rect width="1680" height="1050" fill="#FFFBFB"/>
+  
+    <rect width="1680" height="56" fill="#FDF7F7"/>
+    <line x1="0" y1="56" x2="1680" y2="56" stroke="#EFE0E2" stroke-width="1.5"/>
+    <circle cx="32" cy="28" r="7" fill="#F87171"/>
+    <circle cx="56" cy="28" r="7" fill="#FBBF24"/>
+    <circle cx="80" cy="28" r="7" fill="#34D399"/>
+    <rect x="605" y="12" width="470" height="32" rx="16" fill="#FFFFFF" stroke="#EFE0E2" stroke-width="1.2"/>
+    <text x="840" y="33" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#64746B">research · 供应链反直觉管理规律与可复现模型</text>
+    
+    <rect x="0" y="56" width="1680" height="994" fill="#FFFBFB"/>
+    <text x="64" y="128" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" fill="#C94A5C" letter-spacing="3">OPERATIONS RESEARCH · 用开源代码验证供应链里的反直觉陷阱</text>
+    <text x="64" y="182" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="40" font-weight="900" fill="#1B2A22">供应链计算运筹与淡旺季柔性优化</text>
+
+    <g transform="translate(64, 224)">
+      <rect width="496" height="218" rx="22" fill="#FFFFFF" stroke="#EBC9CE" stroke-width="2"/>
+      <text x="28" y="44" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#C94A5C">CASE 01 · 冷链交接时点</text>
+      <text x="28" y="88" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#1B2A22">早到等待归谁算？直接改变派车数</text>
+      <text x="28" y="142" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="40" font-weight="800" fill="#1B2A22">108 / 108 证优</text>
+      <text x="28" y="186" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#6E6366">刻画到场 vs 开门结算引发的临界费率迁移</text>
+
+      <rect x="524" width="496" height="218" rx="22" fill="#FFFFFF" stroke="#EFE1E3" stroke-width="1.5"/>
+      <text x="552" y="44" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#D45D27">CASE 02 · 抽样与扣款陷阱</text>
+      <text x="552" y="88" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#1B2A22">罚款越重质量越好？其实存在反转</text>
+      <text x="552" y="142" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="40" font-weight="800" fill="#1B2A22">80,200 组 IP</text>
+      <text x="552" y="186" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#6E6366">同漏出预算净省 13.44%，定位反转边界</text>
+
+      <rect x="1048" width="504" height="218" rx="22" fill="#FFFFFF" stroke="#EFE1E3" stroke-width="1.5"/>
+      <text x="1076" y="44" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#3B82C4">CASE 03 &amp; 顺丰杯 5.2</text>
+      <text x="1076" y="88" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800" fill="#1B2A22">仓容鲁棒优化 &amp; 淡旺季弹性池</text>
+      <text x="1076" y="142" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="40" font-weight="800" fill="#1B2A22">-21.84 pp 转场率</text>
+      <text x="1076" y="186" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" fill="#6E6366">147 情景留出 CV-DRO + 快递淡旺季方案</text>
+    </g>
+
+    <rect x="64" y="474" width="996" height="510" rx="24" fill="#FFFFFF" stroke="#EFE1E3" stroke-width="1.5"/>
+    <text x="98" y="526" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="800" fill="#1B2A22">数值实验曲线 · 临界相变点与尾部风险压降</text>
+    <text x="98" y="558" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#7D6F72">Python + HiGHS 开源求解器可复现 · 25 &amp; 50 客户非线性腐败基准</text>
+
+    <line x1="112" y1="620" x2="1010" y2="620" stroke="#F0E6E8" stroke-dasharray="6,6"/>
+    <line x1="112" y1="705" x2="1010" y2="705" stroke="#F0E6E8" stroke-dasharray="6,6"/>
+    <line x1="112" y1="790" x2="1010" y2="790" stroke="#F0E6E8" stroke-dasharray="6,6"/>
+    <line x1="112" y1="875" x2="1010" y2="875" stroke="#D8C6C9" stroke-width="1.5"/>
+
+    <path d="M 112 835 C 240 818, 360 760, 490 715 C 620 670, 760 638, 1004 612 L 1004 875 L 112 875 Z" fill="url(#curveCoral)"/>
+    <path d="M 112 835 C 240 818, 360 760, 490 715 C 620 670, 760 638, 1004 612" fill="none" stroke="#D95C6E" stroke-width="5"/>
+    <path d="M 112 850 C 260 842, 410 810, 560 785 C 710 755, 840 738, 1004 720" fill="none" stroke="#3B82C4" stroke-width="4" stroke-dasharray="10,8"/>
+
+    <line x1="560" y1="600" x2="560" y2="875" stroke="#E8713A" stroke-width="2" stroke-dasharray="6,6"/>
+    <circle cx="560" cy="692" r="9" fill="#D95C6E" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="580" y="654" width="232" height="58" rx="12" fill="#FFF5F6" stroke="#E8A5AE" stroke-width="1.5"/>
+    <text x="598" y="680" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" font-weight="700" fill="#C94A5C">临界相变点 p*</text>
+    <text x="598" y="702" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#4B3B3E">宽松运力全组触发多派车</text>
+
+    <text x="112" y="924" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="600" fill="#C94A5C">━━ 开门结算总腐败与派车成本</text>
+    <text x="430" y="924" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="600" fill="#3B82C4">╌╌ 到场结算基线策略</text>
+
+    <rect x="1090" y="474" width="526" height="510" rx="24" fill="#FFFFFF" stroke="#EFE1E3" stroke-width="1.5"/>
+    <text x="1122" y="526" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="800" fill="#1B2A22">一页看懂核心公式与复现</text>
+
+    <rect x="1122" y="556" width="462" height="114" rx="16" fill="#FFF7F8" stroke="#F0D4D8" stroke-width="1.2"/>
+    <text x="1148" y="594" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#C94A5C">外租临时工位是否划算？临界价公式</text>
+    <text x="1148" y="644" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="28" font-weight="800" fill="#1B2A22">p_ext* = (G - h) / (w · L)</text>
+
+    <rect x="1122" y="694" width="462" height="150" rx="16" fill="#F8FAF8" stroke="#DFE8DF" stroke-width="1.2"/>
+    <text x="1148" y="732" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" font-weight="700" fill="#238255">$ python reproduce_all.py --verify</text>
+    <text x="1148" y="766" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#2F4238">[OK] 108/108 MILP optimal verified</text>
+    <text x="1148" y="798" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#2F4238">[OK] 147-scenario CV-DRO holdout</text>
+    <text x="1148" y="830" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#2F4238">[OK] LaTeX PDF + tables compiled</text>
+
+    <rect x="1122" y="876" width="462" height="72" rx="16" fill="#FFF5F6" stroke="#F0CCD1" stroke-width="1.2"/>
+    <text x="1148" y="908" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700" fill="#B84052">透明声明：工作论文 + 完整 AI 辅助披露</text>
+    <text x="1148" y="934" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#6E5C60">面向供应链同行交流，附一页速览与复现清单</text>
+    
+</svg>
