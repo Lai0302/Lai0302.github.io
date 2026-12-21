@@ -61,14 +61,14 @@
       safetyPct: 20
     },
     smed: [
-      { name: "去仓库寻找下一批模具与规格单", min: 10, ext: false, fast: false },
-      { name: "搬运新模具到机台旁并做预热", min: 8, ext: false, fast: false },
-      { name: "寻找扳手、螺栓与首检卡尺", min: 5, ext: false, fast: false },
-      { name: "停机松开 8 颗旧模具紧固螺栓并吊下旧模", min: 9, ext: false, fast: false },
-      { name: "吊装新模具并目测对中找正", min: 8, ext: false, fast: false },
-      { name: "锁紧新模具压板与连接冷却/气管", min: 6, ext: false, fast: false },
-      { name: "手动反复试板微调参数直到首件合格", min: 12, ext: false, fast: false },
-      { name: "将旧模具清理送回模具库", min: 6, ext: false, fast: false }
+      { name: "去仓库寻找下一批模具与规格单", min: 10, fastMin: 4, ext: false, fast: false },
+      { name: "搬运新模具到机台旁并做预热", min: 8, fastMin: 4, ext: false, fast: false },
+      { name: "寻找扳手、螺栓与首检卡尺", min: 5, fastMin: 2, ext: false, fast: false },
+      { name: "停机松开 8 颗旧模具紧固螺栓并吊下旧模", min: 9, fastMin: 2.5, ext: false, fast: false },
+      { name: "吊装新模具并目测对中找正（改定位销一键对中）", min: 8, fastMin: 2.0, ext: false, fast: false },
+      { name: "锁紧新模具压板与连接气管（改快锁夹具与快插接头）", min: 6, fastMin: 1.5, ext: false, fast: false },
+      { name: "手动反复试板微调参数（改数显限位块取消试调）", min: 12, fastMin: 1.5, ext: false, fast: false },
+      { name: "将旧模具清理送回模具库", min: 6, fastMin: 3, ext: false, fast: false }
     ]
   };
 
@@ -130,7 +130,7 @@
     }
     $$(".tb-tab").forEach((b) => b.classList.toggle("active", b.dataset.view === view));
     render();
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo(0, 0);
   }
 
   /* ========================================================================
@@ -476,10 +476,12 @@
         const y = 24 + chartH - bh;
         const isOver = val > takt;
         const fill = isOver ? "#D95C6E" : val >= takt * 0.85 ? "#2E9E6B" : "#3B82C4";
+        const nearTakt = Math.abs(y - taktY) < 22 && bh > 32;
+        const labelTxt = st.name.length > 8 ? st.name.slice(0, 7) + "…" : st.name;
         return `
           <rect x="${x}" y="${y}" width="64" height="${bh}" rx="8" fill="${fill}"/>
-          <text x="${x + 32}" y="${Math.max(18, y - 8)}" text-anchor="middle" font-family="var(--mono)" font-size="13" font-weight="800" fill="${fill}">${val}s</text>
-          <text x="${x + 32}" y="${24 + chartH + 22}" text-anchor="middle" font-size="12" font-weight="600" fill="#485B50">${esc(st.name.slice(0, 7))}</text>
+          <text x="${x + 32}" y="${nearTakt ? y + 20 : Math.max(18, y - 8)}" text-anchor="middle" font-family="var(--mono)" font-size="13" font-weight="800" fill="${nearTakt ? "#FFFFFF" : fill}">${val}s</text>
+          <text x="${x + 32}" y="${24 + chartH + 22}" text-anchor="middle" font-size="11.5" font-weight="600" fill="#485B50">${esc(labelTxt)}</text>
         `;
       })
       .join("");
@@ -761,8 +763,8 @@
 
   function renderSmedTool() {
     const baseTotal = state.smed.reduce((s, x) => s + x.min, 0);
-    const currInt = state.smed.reduce((s, x) => s + (x.ext ? 0 : x.fast ? x.min * 0.45 : x.min), 0);
-    const currExt = state.smed.reduce((s, x) => s + (x.ext ? (x.fast ? x.min * 0.45 : x.min) : 0), 0);
+    const currInt = state.smed.reduce((s, x) => s + (x.ext ? 0 : x.fast ? x.fastMin : x.min), 0);
+    const currExt = state.smed.reduce((s, x) => s + (x.ext ? (x.fast ? x.fastMin : x.min) : 0), 0);
     const cutPct = baseTotal > 0 ? ((baseTotal - currInt) / baseTotal) * 100 : 0;
 
     return `
@@ -789,7 +791,7 @@
           <div class="smed-list">
             ${state.smed
               .map((step, i) => {
-                const effMin = step.fast ? (step.min * 0.45).toFixed(1) : step.min;
+                const effMin = step.fast ? step.fastMin.toFixed(1) : step.min;
                 return `
                   <div class="smed-row${step.ext ? " is-ext" : ""}">
                     <div>
