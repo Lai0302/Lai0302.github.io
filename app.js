@@ -88,14 +88,19 @@
                   ${p.features.map((f) => `<li>${f}</li>`).join("")}
                 </ul>
                 <div class="act-actions">
-                  <button type="button" class="go" data-open-project="${p.id}">
-                    <span>${esc(p.ctaText || "查看详情与用法")}</span>
-                    <span aria-hidden="true">→</span>
-                  </button>
                   ${
-                    p.externalUrl
-                      ? `<a class="go-sec" href="${esc(p.externalUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.externalLabel || "免费获取 ↗")}</a>`
-                      : ""
+                    p.directUrl
+                      ? `<a class="go" href="${esc(p.directUrl)}"><span>${esc(p.ctaText || "立即进入")}</span><span aria-hidden="true">→</span></a>
+                         <button type="button" class="go-sec" data-open-project="${p.id}">查看详细介绍</button>`
+                      : `<button type="button" class="go" data-open-project="${p.id}">
+                           <span>${esc(p.ctaText || "查看详情与用法")}</span>
+                           <span aria-hidden="true">→</span>
+                         </button>
+                         ${
+                           p.externalUrl
+                             ? `<a class="go-sec" href="${esc(p.externalUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.externalLabel || "免费获取 ↗")}</a>`
+                             : ""
+                         }`
                   }
                 </div>
               </div>

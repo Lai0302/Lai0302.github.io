@@ -14,26 +14,72 @@ window.SITE_DATA = {
   brand: {
     name: "阿来爱生活",
     enName: "ALAI LOVES LIFE",
-    eyebrow: "阿来爱生活 · 实用工具 × 精益方法 × 生活复利",
-    heroLine1: "好用的工具，顺手的生活",
+    eyebrow: "阿来爱生活 · 用精益防呆与 AI 轻工具，消灭工作与生活里的无效内耗",
+    heroLine1: "精益思维 × 实用轻工具",
     heroLine2: "一切行为，都是为了更好的生活",
-    bio: "你好，我是阿来。这个小站不堆砌空洞概念，只放我自己反复验证过、你拿来就能直接省时间的东西：3 分钟理清开支的预算基线、免费开源的六级锁屏背词台、不上传隐私的本机办公箱，以及从供应链一线沉淀出来的防呆避坑方法。愿你在这里带走一点趁手的工具，把省下来的时间留给热爱的生活。",
-    manifesto: "知足长乐，同时保持仰望星空的野心——做好用的工具，写能帮到别人的干货，让每一次认真行动，都换来更轻盈、更有底气的生活。",
-    scrollCueTitle: "往下滑，挑一件用得上的工具",
-    scrollCueSub: "6 个实用工具与方法论 · 底部附可直接带走的干货锦囊",
+    bio: "你好，我是阿来，一名深耕「精益生产 + AI 数字化提效」的供应链实践者。这里是我亲手打磨的旗舰学习站「阿来精益学堂」，以及一批你拿来就能直接省时间的免费生活与效率小工具——愿你在这里带走一点趁手的方法，把省下来的时间留给真正热爱的生活。",
+    manifesto: "用精益防呆与 AI 轻工具，消灭工作与生活里的无效内耗——一切行为，都是为了更好的生活。",
+    scrollCueTitle: "往下滑，第一站就是「阿来精益学堂」",
+    scrollCueSub: "1 座全栈精益学习站 + 6 个实用工具与方法 · 免费持续更新",
     updatedAt: "2026.12",
     copyright: "© 2026 阿来爱生活 · Alai Loves Life",
     footerNote: "一切行为，都是为了更好的生活 · 持续免费分享与更新"
   },
 
   /**
-   * 按「对来访者的直接实用价值」排序的 6 个一屏一作展示
-   * 前 3 屏为大众可直接使用的生活/学习/办公工具；后 3 屏为面向供应链/制造/职场同行的可迁移方法论
+   * 按「旗舰精益主线 + 利他价值」排序的 6 个一屏一作展示
    */
   projects: [
     {
-      id: "budget-base",
+      id: "lean",
       num: "01",
+      shortNav: "精益学堂",
+      category: "旗舰学习站",
+      slug: "LEAN.ATLAS",
+      tag: "12 章精讲 · 5 大计算器 · 在线直达",
+      forWho: "适合：工业工程/供应链同学、制造业精益管培生、班组长与想系统学精益的实践者",
+      accent: "#2E9E6B",
+      title: "阿来精益学堂 · 系统精益生产学习站",
+      statNumber: "12 章 · 5 引擎",
+      statUnit: "交互式丰田屋 + 36 题实战 + 42 条中英日术语",
+      desc: "把精益生产全部核心知识做成一座真正能带去车间用的免费学习站：不仅讲透 TPS 丰田屋、VSM、节拍平衡、看板、SMED、OEE 与厂内物流，更内置 5 大实时可视化工程计算器与可打印实战模板。",
+      features: [
+        "<strong>交互式丰田屋 + 12 章完整精讲</strong>：覆盖五大原则、八大浪费、5S、VSM、山积表、看板、SMED、防呆安灯、TPM、A3、厂内物流 PFEP 及经营账本潜规则",
+        "<strong>5 大实时精益工程计算器</strong>：在线绘制山积表（Yamazumi）节拍红线、OEE 仪表盘、VSM 增值比、看板张数与 SMED 内外换模沙盘",
+        "<strong>36 道现场情景题 + 42 条中英日词典 + 4 套模板</strong>：本地记录掌握进度与错题本，支持 ⌘K 全局瞬时检索与一键复制 A3/5S/VSM 表格"
+      ],
+      ctaText: "立即进入阿来精益学堂",
+      directUrl: "lean/",
+      externalUrl: "lean/",
+      externalLabel: "直接进入精益学堂 →",
+      deskImg: "assets/previews/lean-desk.svg",
+      mobImg: "assets/previews/lean-mob.svg",
+      detail: {
+        status: "v1.0 已正式上线 · 全站免费无广告，支持电脑与手机车间现场直接使用",
+        forWho: "供应链管理/工业工程学生、制造业精益管培生、IE 工程师、班组长以及准备进入外企/日企制造体系的同行",
+        background: "市面上很多精益资料要么是零散的鸡汤口号，要么是晦涩难查的几百页 PDF。我希望打造一座像顶级交互教材一样清爽好查、又能直接当成工程工具台使用的中文精益学习站。",
+        takeaways: [
+          "先点进「丰田屋总览」建立全局框架，再按 01→12 章顺序精读并勾选每章自检清单（进度自动保存在浏览器本地）",
+          "去车间或算案例时直接打开「5 大计算器」，把实测秒数和库存天数填进去，自动画出山积表、OEE 仪表盘并给出改善建议",
+          "用「中英日三语词典」随时查 Muda / Jidoka / Heijunka / Poka-Yoke 原词，用「车间模板」一键复制 A3 报告与八大浪费巡检表"
+        ],
+        highlights: [
+          "12 章内容全部融入一线真实案例与“90%工厂常踩误区”，绝不堆砌空洞概念",
+          "内置 36 道精选计算题与情景陷阱题，答错自动进入错题回炉本",
+          "支持 ⌘K 快捷键全站瞬时搜索章节、公式、计算器与中英日术语"
+        ],
+        metrics: [
+          { label: "系统课程", value: "12 章全覆盖" },
+          { label: "工程计算器", value: "5 大实时模拟" },
+          { label: "实战题库", value: "36 道情景题" },
+          { label: "三语术语", value: "42 条中英日" }
+        ],
+        stack: ["交互式丰田屋", "实时 SVG 山积表", "OEE 仪表盘", "中英日三语词典", "本地进度持久化"]
+      }
+    },
+    {
+      id: "budget-base",
+      num: "02",
       shortNav: "钱花哪了",
       category: "生活减负",
       slug: "BUDGET.BASE",
@@ -79,7 +125,7 @@ window.SITE_DATA = {
     },
     {
       id: "cet6-wordflow",
-      num: "02",
+      num: "03",
       shortNav: "六级工作台",
       category: "免费开源",
       slug: "WORDFLOW",
@@ -125,7 +171,7 @@ window.SITE_DATA = {
     },
     {
       id: "local-omnibox",
-      num: "03",
+      num: "04",
       shortNav: "隐私办公箱",
       category: "效率减负",
       slug: "OMNIBOX",
@@ -171,7 +217,7 @@ window.SITE_DATA = {
     },
     {
       id: "color-qc",
-      num: "04",
+      num: "05",
       shortNav: "色库治理",
       category: "供应链实战",
       slug: "COLOR.QC",
@@ -218,7 +264,7 @@ window.SITE_DATA = {
     },
     {
       id: "qe-copilot",
-      num: "05",
+      num: "06",
       shortNav: "QE 工作台",
       category: "人机协作",
       slug: "QE.COPILOT",
@@ -265,7 +311,7 @@ window.SITE_DATA = {
     },
     {
       id: "supply-chain-or",
-      num: "06",
+      num: "07",
       shortNav: "运筹规律",
       category: "决策参考",
       slug: "OR.MODELS",

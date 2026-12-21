@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 693 1500" width="693" height="1500">
+  <rect width="693" height="1500" fill="#F8FAF6"/>
+  <text x="48" y="54" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#1B2A22">09:41</text>
+  <rect x="264" y="22" width="164" height="40" rx="20" fill="#1F2A24"/>
+  <text x="44" y="138" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="800" fill="#2E9E6B">阿来精益学堂 · LEAN ATLAS</text>
+  <text x="44" y="194" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="900" fill="#1B2A22">系统学透精益生产</text>
+
+  <rect x="40" y="236" width="613" height="220" rx="28" fill="#23573E"/>
+  <text x="74" y="294" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="18" fill="#B2E8CC">TPS HOUSE · 交互式丰田屋</text>
+  <text x="74" y="352" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="32" font-weight="900" fill="#FFFFFF">12 章精讲 · 5 大计算器</text>
+  <text x="74" y="406" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" fill="#D9F2E4">36 道实战题 · 42 条中英日术语</text>
+
+  <rect x="40" y="486" width="296" height="216" rx="24" fill="#FFFFFF" stroke="#DCE8D9" stroke-width="1.5"/>
+  <text x="68" y="540" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" font-weight="800" fill="#2E9E6B">TOOL 01</text>
+  <text x="68" y="592" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="900" fill="#1B2A22">山积表平衡</text>
+  <text x="68" y="640" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#64786C">实时画节拍红线</text>
+
+  <rect x="357" y="486" width="296" height="216" rx="24" fill="#FFFFFF" stroke="#DCE8D9" stroke-width="1.5"/>
+  <text x="385" y="540" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" font-weight="800" fill="#E8713A">TOOL 02</text>
+  <text x="385" y="592" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="900" fill="#1B2A22">OEE 仪表盘</text>
+  <text x="385" y="640" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#64786C">定位第一改善抓手</text>
+
+  <rect x="40" y="726" width="296" height="216" rx="24" fill="#FFFFFF" stroke="#DCE8D9" stroke-width="1.5"/>
+  <text x="68" y="780" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" font-weight="800" fill="#3B82C4">TOOL 03</text>
+  <text x="68" y="832" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="900" fill="#1B2A22">看板与 VSM</text>
+  <text x="68" y="880" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#64786C">一键算 PCE 增值比</text>
+
+  <rect x="357" y="726" width="296" height="216" rx="24" fill="#FFFFFF" stroke="#DCE8D9" stroke-width="1.5"/>
+  <text x="385" y="780" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="19" font-weight="800" fill="#7C63C9">TOOL 04</text>
+  <text x="385" y="832" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="26" font-weight="900" fill="#1B2A22">SMED 沙盘</text>
+  <text x="385" y="880" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#64786C">内转外压缩停机</text>
+
+  <rect x="40" y="974" width="613" height="310" rx="26" fill="#FFFFFF" stroke="#DCE8D9" stroke-width="1.5"/>
+  <text x="74" y="1032" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="900" fill="#1B2A22">中 / 英 / 日 三语精益词典</text>
+  <text x="74" y="1090" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" fill="#2E9E6B">自働化 · Jidoka · 自働化</text>
+  <text x="74" y="1144" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" fill="#E8713A">平准化 · Heijunka · 平準化</text>
+  <text x="74" y="1198" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="20" fill="#3B82C4">水蜘蛛 · Mizusumashi · 水すまし</text>
+  <text x="74" y="1250" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" fill="#64786C">支持 ⌘K 瞬间搜索全部章节、公式与术语</text>
+
+  <rect x="40" y="1334" width="613" height="90" rx="45" fill="#2E9E6B"/>
+  <text x="346" y="1389" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="25" font-weight="800" fill="#FFFFFF">立即进入阿来精益学堂 →</text>
+</svg>

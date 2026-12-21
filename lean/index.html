@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>阿来精益学堂 · Lean Atlas — 系统精益生产学习与工程计算站</title>
+  <meta name="description" content="系统全面、免费实用的中文精益生产学习站：交互式丰田屋、12章精益全知识精讲、5大在线工程计算器（山积表/OEE/VSM/看板/SMED）、36道现场实战刷题、中英日三语精益词典与可打印车间模板。" />
+  <meta name="theme-color" content="#F8FAF6" />
+  <meta property="og:title" content="阿来精益学堂 · Lean Atlas — 系统精益生产学习与工程计算站" />
+  <meta property="og:description" content="交互式丰田屋 + 12章系统精益教程 + 5大在线工程计算器 + 36道情景刷题 + 42条中英日术语词典 + 车间实战模板，由「阿来爱生活」免费维护。" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="lean.css" />
+</head>
+<body>
+  <!-- Sticky Top App Navigation -->
+  <header class="topbar" role="banner">
+    <div class="tb-left">
+      <a class="back-home" href="../?from=lean" title="返回阿来爱生活主站">← 阿来爱生活</a>
+      <button type="button" class="app-brand" data-view="overview">
+        <img src="../favicon.svg" alt="" width="24" height="24" />
+        <span>阿来精益学堂</span>
+        <span class="ver-pill">Lean Atlas</span>
+      </button>
+    </div>
+
+    <nav class="tb-tabs" id="topTabs" aria-label="学习模块切换">
+      <button type="button" class="tb-tab active" data-view="overview">丰田屋总览</button>
+      <button type="button" class="tb-tab" data-view="learn">12 章精讲</button>
+      <button type="button" class="tb-tab" data-view="tools">5 大计算器</button>
+      <button type="button" class="tb-tab" data-view="quiz">实战刷题</button>
+      <button type="button" class="tb-tab" data-view="glossary">中英日词典</button>
+      <button type="button" class="tb-tab" data-view="templates">车间模板</button>
+    </nav>
+
+    <div class="tb-right">
+      <button type="button" class="search-trigger" id="openSearch" aria-label="全局搜索">
+        <span>搜索知识点 / 日语术语…</span>
+        <kbd>⌘K</kbd>
+      </button>
+      <div class="prog-badge" id="topProgressBadge" title="当前已掌握章节进度">0/12 章</div>
+    </div>
+  </header>
+
+  <!-- Main Single-Page App Stage -->
+  <main class="app-main" id="appMain"></main>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="af-inner">
+      <div>
+        <strong>阿来精益学堂 · Lean Atlas</strong> — 由 <a href="../?from=lean" class="af-link">阿来爱生活</a> 持续免费维护。一切行为，都是为了更好的生活。
+      </div>
+      <div class="af-links">
+        <button type="button" class="af-link" data-view="tools">工程计算器</button>
+        <button type="button" class="af-link" data-view="glossary">中英日术语</button>
+        <button type="button" class="af-link" data-view="templates">车间模板</button>
+        <a href="https://github.com/Lai0302/Lai0302.github.io" target="_blank" rel="noopener noreferrer" class="af-link">GitHub 源码 ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Search Command Modal -->
+  <div class="modal-mask" id="searchMask" aria-hidden="true">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="全站搜索">
+      <div class="sm-input-row">
+        <span class="sm-icon">🔍</span>
+        <input type="text" id="globalSearchInput" placeholder="输入中文、英文或日语罗马音（如：OEE、Kanban、Muda、山积表、SMED、PFEP）…" autocomplete="off" />
+        <button type="button" class="sm-close" id="closeSearch">ESC</button>
+      </div>
+      <div class="sm-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/curriculum.js"></script>
+  <script src="data/glossary-quiz.js"></script>
+  <script src="lean.js"></script>
+</body>
+</html>
