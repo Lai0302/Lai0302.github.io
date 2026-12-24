@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>春日供应链学堂 · Supply Chain Atlas — 阿来爱生活 × 夏音 108 节点数字知识库</title>
+  <meta name="description" content="由阿来爱生活 × 数字搭档夏音持续维护的免费供应链系统学习站：对标 SCOR DS 与 APICS 标准，9 大模块 108 个全行业核心节点、12 集因果养成主线、两难微沙盘与在线 Tim Cook 鲜奶库存/GMROI 计算器。" />
+  <meta name="theme-color" content="#F8FAF6" />
+  <meta property="og:title" content="春日供应链学堂 · Supply Chain Atlas — 阿来爱生活 × 夏音" />
+  <meta property="og:description" content="9 大模块 108 节点全行业供应链数字知识库 + 交互式全景地图 + 因果养成主线 + 动态安全库存与 GMROI 计算器。" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F8FAF6;
+      --bg-soft: #EFF5EC;
+      --canvas: #FAF8F3;
+      --card: #FFFFFF;
+      --fg: #1B2A22;
+      --fg-soft: #485B50;
+      --dim: #65756C;
+      --line: #DCE6DF;
+      --line-strong: #CBD8C8;
+      --green: #2E9E6B;
+      --spring: #84B896;
+      --spring-soft: #EAF6EF;
+      --forest: #237A50;
+      --logistics: #6CA9D8;
+      --logistics-soft: #E8F4FC;
+      --blue: #2F5E85;
+      --orange: #E79A5E;
+      --orange-soft: #FDF3EA;
+      --coral: #D66853;
+      --coral-soft: #FCEEEB;
+      --sans: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif;
+      --mono: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace;
+      --shadow: 0 8px 26px rgba(27, 42, 34, 0.055);
+      --shadow-lg: 0 18px 44px rgba(27, 42, 34, 0.10);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { background: var(--bg); color: var(--fg); font-family: var(--sans); scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+    body {
+      background-color: var(--bg);
+      background-image: radial-gradient(rgba(132,184,150,0.2) 1.2px, transparent 1.2px);
+      background-size: 30px 30px;
+      color: var(--fg);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+
+    /* Sticky Topbar matching lean/index.html */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 80;
+      min-height: 62px;
+      padding: 8px clamp(14px, 2.2vw, 28px);
+      background: rgba(248, 250, 246, 0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(27, 42, 34, 0.07);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tb-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .back-home {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--forest);
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--spring-soft);
+      border: 1px solid #C8E5D4;
+      white-space: nowrap;
+      transition: background 0.2s;
+    }
+    .back-home:hover { background: #DCF0E5; }
+    .app-brand { display: inline-flex; align-items: center; gap: 8px; font-size: 15.5px; font-weight: 900; white-space: nowrap; }
+    .ver-pill {
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--logistics-soft);
+      border: 1px solid #C6DFEE;
+      color: var(--blue);
+    }
+    .tb-tabs {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: #EEF4EC;
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      flex-wrap: wrap;
+    }
+    .tb-tab {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--fg-soft);
+      padding: 6px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all 0.2s;
+    }
+    .tb-tab:hover { color: var(--fg); }
+    .tb-tab.active {
+      background: #FFFFFF;
+      color: var(--forest);
+      box-shadow: 0 2px 8px rgba(27,42,34,0.08);
+    }
+    .tb-right { display: flex; align-items: center; gap: 8px; }
+    .sister-link {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--blue);
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--logistics-soft);
+      border: 1px solid #C6DFEE;
+      white-space: nowrap;
+    }
+    .sister-link:hover { background: #D7ECFA; }
+    .prog-badge {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--forest);
+      background: var(--spring-soft);
+      border: 1px solid #C8E5D4;
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Main Container */
+    .main { flex: 1; max-width: 1200px; width: 100%; margin: 0 auto; padding: 26px clamp(16px, 2.5vw, 28px) 64px; }
+
+    /* Hero Card */
+    .hero {
+      background: linear-gradient(135deg, #FFFFFF 0%, #F3FAF5 58%, #EEF6FC 100%);
+      border: 1.5px solid var(--line);
+      border-radius: 26px;
+      padding: clamp(22px, 3vw, 34px);
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+    .hero-avatar-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; flex-shrink: 0; }
+    .hero-avatar {
+      width: 132px;
+      height: 132px;
+      border-radius: 24px;
+      border: 3.5px solid var(--spring);
+      overflow: hidden;
+      background: var(--canvas);
+      box-shadow: 0 10px 24px rgba(132,184,150,0.22);
+    }
+    .hero-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+    .outfit-switcher { display: flex; gap: 5px; }
+    .outfit-dot {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--line-strong);
+      color: var(--dim);
+      cursor: pointer;
+    }
+    .outfit-dot.active { background: var(--forest); color: #FFF; border-color: var(--forest); }
+
+    .hero-content { flex: 1; min-width: 260px; }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--spring-soft);
+      color: var(--forest);
+      padding: 4px 13px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .hero h1 { font-size: clamp(24px, 3vw, 32px); font-weight: 900; line-height: 1.25; margin-bottom: 8px; }
+    .hero p { color: var(--fg-soft); font-size: 14.5px; max-width: 740px; }
+
+    .hero-stats { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+    .stat-chip {
+      background: #FFFFFF;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 6px 13px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--fg);
+    }
+    .stat-chip strong { color: var(--forest); font-family: var(--mono); }
+
+    .progress-box {
+      margin-top: 14px;
+      background: rgba(255,255,255,0.92);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 10px 16px;
+    }
+    .progress-head { display: flex; justify-content: space-between; font-size: 12.5px; font-weight: 700; margin-bottom: 6px; flex-wrap: wrap; gap: 6px; }
+    .progress-track { height: 9px; background: #E3ECE6; border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--green), var(--logistics)); border-radius: 999px; transition: width 0.35s ease; }
+
+    /* Interactive MiniMap Bar */
+    .minimap-card {
+      background: var(--card);
+      border: 1.5px solid var(--line);
+      border-radius: 22px;
+      padding: 20px 24px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+    }
+    .minimap-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; }
+    .minimap-title { font-size: 16px; font-weight: 900; }
+    .minimap-hint { font-size: 12.5px; color: var(--dim); }
+    .hub-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 10px; }
+    .hub-btn {
+      background: var(--bg);
+      border: 1.5px solid var(--line);
+      border-radius: 16px;
+      padding: 12px 14px;
+      text-align: left;
+      transition: all 0.2s;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .hub-btn:hover { border-color: var(--green); transform: translateY(-2px); }
+    .hub-btn.active { background: var(--spring-soft); border-color: var(--green); box-shadow: 0 6px 16px rgba(46,158,107,0.14); }
+    .hub-btn.blue.active { background: var(--logistics-soft); border-color: var(--logistics); }
+    .hub-code { font-family: var(--mono); font-size: 11px; font-weight: 800; color: var(--dim); }
+    .hub-name { font-size: 14px; font-weight: 800; color: var(--fg); }
+    .hub-count { font-size: 11.5px; color: var(--dim); }
+
+    /* Filter Bar */
+    .filters {
+      background: var(--card);
+      border: 1.5px solid var(--line);
+      border-radius: 18px;
+      padding: 14px 18px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+    }
+    .filters input, .filters select {
+      padding: 8px 13px;
+      border-radius: 11px;
+      border: 1.5px solid var(--line);
+      background: var(--bg);
+      font-size: 13.5px;
+      color: var(--fg);
+      outline: none;
+    }
+    .filters input:focus, .filters select:focus { border-color: var(--green); }
+    .filters input { flex: 1; min-width: 220px; }
+    .checkbox-label { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; font-weight: 600; cursor: pointer; }
+
+    /* Module & Node Cards */
+    .module-block { margin-bottom: 28px; }
+    .module-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px dashed var(--line-strong);
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .module-title { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 900; }
+    .module-dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+    .module-meta { font-size: 12.5px; color: var(--dim); font-weight: 600; }
+
+    .node-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 15px; }
+    .node-card {
+      background: var(--card);
+      border: 1.5px solid var(--line);
+      border-radius: 20px;
+      padding: 18px 20px;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      box-shadow: 0 4px 14px rgba(27,42,34,0.03);
+    }
+    .node-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); border-color: var(--green); }
+    .node-card.published { border-color: var(--spring); background: linear-gradient(180deg, #FFFFFF 0%, #F7FCF8 100%); }
+    .node-card.completed { border-color: var(--green); }
+
+    .node-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .node-id { font-family: var(--mono); font-size: 11.5px; font-weight: 800; color: var(--forest); background: var(--spring-soft); padding: 3px 9px; border-radius: 8px; }
+    .badges { display: flex; gap: 5px; flex-wrap: wrap; }
+    .badge { font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+    .badge-ep { background: var(--orange-soft); color: #C96A29; }
+    .badge-lv { background: #F1F4F2; color: var(--dim); }
+    .badge-pub { background: var(--green); color: #FFF; }
+    .badge-done { background: var(--logistics-soft); color: var(--blue); }
+
+    .node-title { font-size: 15.5px; font-weight: 800; line-height: 1.38; color: var(--fg); }
+    .node-en { font-size: 12px; color: var(--dim); font-family: var(--mono); }
+    .node-pitfall { font-size: 12.5px; color: #7C5338; background: var(--orange-soft); padding: 7px 11px; border-radius: 10px; line-height: 1.45; }
+    .node-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; padding-top: 4px; }
+    .tag { font-size: 11px; color: var(--blue); background: var(--logistics-soft); padding: 2px 8px; border-radius: 6px; font-weight: 600; }
+
+    /* Calculator Panel */
+    .calc-panel {
+      display: none;
+      background: var(--card);
+      border: 1.5px solid var(--spring);
+      border-radius: 24px;
+      padding: clamp(22px, 3vw, 32px);
+      box-shadow: var(--shadow);
+    }
+    .calc-panel.active { display: block; }
+    .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 18px; }
+    .calc-field { display: flex; flex-direction: column; gap: 6px; }
+    .calc-field label { font-size: 13.5px; font-weight: 700; color: var(--fg); }
+    .calc-field input, .calc-field select { padding: 10px 14px; border-radius: 12px; border: 1.5px solid var(--line); font-size: 15px; font-weight: 700; background: var(--bg); }
+    .calc-results { margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+    .metric-card { border-radius: 20px; padding: 20px; background: var(--spring-soft); border: 1.5px solid var(--spring); }
+    .metric-card.blue { background: var(--logistics-soft); border-color: var(--logistics); }
+    .metric-card.orange { background: var(--orange-soft); border-color: var(--orange); }
+    .metric-label { font-size: 13px; font-weight: 700; color: var(--dim); }
+    .metric-val { font-size: 32px; font-weight: 900; font-family: var(--mono); margin: 6px 0; color: var(--fg); }
+    .metric-tip { font-size: 12.5px; color: var(--fg-soft); }
+
+    /* Reader Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(27, 42, 34, 0.48);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 120;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--canvas);
+      border: 2px solid var(--spring);
+      border-radius: 24px;
+      max-width: 880px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: clamp(22px, 3vw, 34px);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.22);
+      position: relative;
+    }
+    .modal-close {
+      position: sticky;
+      top: 0;
+      float: right;
+      background: var(--card);
+      border: 1.5px solid var(--line-strong);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-weight: 800;
+      font-size: 13px;
+    }
+    .article-body h1 { font-size: 24px; margin: 12px 0 14px; line-height: 1.3; }
+    .article-body h2 { font-size: 18.5px; margin: 22px 0 10px; color: var(--forest); border-left: 4px solid var(--green); padding-left: 10px; }
+    .article-body h3 { font-size: 15.5px; margin: 16px 0 8px; color: var(--blue); }
+    .article-body p { margin: 8px 0; font-size: 15px; }
+    .article-body ul, .article-body ol { margin: 8px 0 12px 22px; font-size: 15px; }
+    .article-body blockquote { background: var(--card); border-left: 4px solid var(--orange); padding: 12px 16px; border-radius: 0 14px 14px 0; margin: 12px 0; }
+    .article-body details { background: var(--card); border: 1.5px solid var(--logistics); border-radius: 16px; padding: 14px 18px; margin: 14px 0; }
+    .article-body summary { font-weight: 800; color: var(--blue); cursor: pointer; }
+    .article-body code { background: #EBF1ED; padding: 2px 6px; border-radius: 6px; font-size: 13px; font-family: var(--mono); }
+    .action-row { display: flex; gap: 12px; margin-top: 22px; flex-wrap: wrap; }
+    .btn-primary { background: var(--green); color: #FFF; padding: 11px 22px; border-radius: 999px; font-weight: 800; font-size: 14px; }
+    .btn-primary:hover { background: var(--forest); }
+    .btn-secondary { background: var(--logistics-soft); color: var(--blue); border: 1.5px solid var(--logistics); padding: 10px 20px; border-radius: 999px; font-weight: 800; font-size: 14px; }
+
+    /* Footer matching lean/index.html */
+    .app-footer {
+      border-top: 1px solid var(--line);
+      background: rgba(255,255,255,0.75);
+      padding: 22px clamp(16px, 2.5vw, 28px);
+      font-size: 13px;
+      color: var(--dim);
+    }
+    .af-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .af-links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .af-link { color: var(--forest); font-weight: 700; }
+    .af-link:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="topbar" role="banner">
+    <div class="tb-left">
+      <a class="back-home" href="../?from=supply-chain" title="返回阿来爱生活主站">← 阿来爱生活</a>
+      <button type="button" class="app-brand" id="brandHomeBtn">
+        <img src="../favicon.svg" alt="" width="24" height="24" />
+        <span>春日供应链学堂</span>
+        <span class="ver-pill">Supply Chain Atlas</span>
+      </button>
+    </div>
+
+    <nav class="tb-tabs" aria-label="供应链学习视图切换">
+      <button type="button" class="tb-tab active" data-tab="story">🌱 故事养成（12 集）</button>
+      <button type="button" class="tb-tab" data-tab="encyclopedia">🧭 108 节点大百科</button>
+      <button type="button" class="tb-tab" data-tab="calculator">🥛 鲜奶库存计算器</button>
+    </nav>
+
+    <div class="tb-right">
+      <a class="sister-link" href="../lean/">阿来精益学堂 ↗</a>
+      <div class="prog-badge" id="topProgBadge">0 / 108 节点</div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <div class="hero-avatar-wrap">
+        <div class="hero-avatar">
+          <img id="xiayinImg" src="./assets/spring-dress.jpg" alt="夏音 Live2D 立绘" />
+        </div>
+        <div class="outfit-switcher" aria-label="切换夏音衣橱">
+          <button type="button" class="outfit-dot active" data-outfit="spring-dress">春裙</button>
+          <button type="button" class="outfit-dot" data-outfit="barista">咖啡</button>
+          <button type="button" class="outfit-dot" data-outfit="logistics-blue">物流</button>
+          <button type="button" class="outfit-dot" data-outfit="rainy-day">雨衣</button>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-kicker">✿ 阿来爱生活（真人主讲） × 夏音（数字搭档） · 对标 SCOR DS &amp; APICS</div>
+        <h1>从春日咖啡馆出发，像 Tim Cook 一样思考供应链</h1>
+        <p>把全行业 108 个供应链核心知识点逐步数字化、结构化、趣味化。零基础可以跟着「故事养成主线」在咖啡馆与便携咖啡机案例里轻松通关；职场同行可以直接切到「108 节点大百科」查公式、看中外标杆、做两难决策沙盘。</p>
+        <div class="hero-stats">
+          <span class="stat-chip"><strong>9</strong> 大 SCOR 模块</span>
+          <span class="stat-chip"><strong>108</strong> 实战节点</span>
+          <span class="stat-chip"><strong>54</strong> 硬核财务/公式层</span>
+          <span class="stat-chip"><strong>中外标杆</strong> Apple · 瑞幸 · 蜜雪 · 丰田 · 山姆</span>
+        </div>
+        <div class="progress-box">
+          <div class="progress-head">
+            <span id="progress-label">🌱 我的春日发芽进度：已点亮 0 / 108 节点</span>
+            <span id="published-label">当前已精编上线：0 篇完整词条（持续更新）</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="minimap-card" id="minimapSection">
+      <div class="minimap-head">
+        <div class="minimap-title">🗺️ 春日供应链全景地图 · 点击模块一键定位</div>
+        <div class="minimap-hint">再次点击已选模块可恢复查看全部</div>
+      </div>
+      <div class="hub-strip" id="hubStrip"></div>
+    </section>
+
+    <div id="catalog-view">
+      <div class="filters">
+        <input id="search-input" type="text" placeholder="🔍 搜索知识点、英文术语、标杆企业（如 Tim Cook / 瑞幸 / 牛鞭 / 冷链 / BOM）…" />
+        <select id="level-filter">
+          <option value="">全部难度</option>
+          <option value="Lv.1">Lv.1 入门</option>
+          <option value="Lv.2">Lv.2 核心实操</option>
+          <option value="Lv.3">Lv.3 高阶实战</option>
+          <option value="Lv.4">Lv.4 架构师级</option>
+        </select>
+        <select id="industry-filter">
+          <option value="">全部行业</option>
+        </select>
+        <label class="checkbox-label">
+          <input type="checkbox" id="formula-only" /> 📐 仅看含公式
+        </label>
+        <label class="checkbox-label">
+          <input type="checkbox" id="published-only" /> ✨ 仅看已精编上线
+        </label>
+      </div>
+      <div id="modules-container"></div>
+    </div>
+
+    <section class="calc-panel" id="calculator-view">
+      <h2>🥛 Tim Cook 鲜奶库存与 GMROI 互动算账工具</h2>
+      <p style="color: var(--dim); margin-top: 6px; font-size: 14px;">对应节点 <code>SC-M6-002</code> &amp; <code>SC-M6-003</code>：输入你的门店或电商品牌数据，实时算出 <strong>动态安全库存（同时考虑销量波动与物流晚点）</strong>、<strong>DIO 周转天数</strong> 与 CFO 最关注的 <strong>GMROI 库存毛利回报率</strong>。</p>
+      <div class="calc-grid">
+        <div class="calc-field"><label>日均销量 D̄（件 / 盒）</label><input id="c-d" type="number" value="25" min="1" /></div>
+        <div class="calc-field"><label>日销量波动标准差 σ_D</label><input id="c-sd" type="number" value="8" min="0" /></div>
+        <div class="calc-field"><label>平均补货提前期 L（天）</label><input id="c-l" type="number" value="3" min="0.5" step="0.5" /></div>
+        <div class="calc-field"><label>物流交期波动标准差 σ_L（天）</label><input id="c-sl" type="number" value="0.5" min="0" step="0.1" /></div>
+        <div class="calc-field">
+          <label>目标不缺货率（服务水平）</label>
+          <select id="c-z">
+            <option value="1.28">90%（Z = 1.28）</option>
+            <option value="1.65" selected>95%（Z = 1.65 · 推荐）</option>
+            <option value="2.05">98%（Z = 2.05）</option>
+            <option value="2.33">99%（Z = 2.33）</option>
+          </select>
+        </div>
+        <div class="calc-field"><label>当前平均库存金额（万元）</label><input id="c-inv" type="number" value="50" min="1" /></div>
+        <div class="calc-field"><label>年度销货成本 COGS（万元）</label><input id="c-cogs" type="number" value="365" min="1" /></div>
+        <div class="calc-field"><label>商品毛利率（%）</label><input id="c-gm" type="number" value="40" min="1" max="95" /></div>
+      </div>
+
+      <div class="calc-results">
+        <div class="metric-card">
+          <div class="metric-label">推荐动态安全库存（SS）</div>
+          <div class="metric-val" id="res-ss">--</div>
+          <div class="metric-tip" id="tip-ss">综合考量销量波动与交期延误风险</div>
+        </div>
+        <div class="metric-card blue">
+          <div class="metric-label">库存周转天数（DIO）</div>
+          <div class="metric-val" id="res-dio">--</div>
+          <div class="metric-tip" id="tip-dio">Tim Cook 把苹果压到了 5 天以内</div>
+        </div>
+        <div class="metric-card orange">
+          <div class="metric-label">库存毛利回报率（GMROI）</div>
+          <div class="metric-val" id="res-gmroi">--</div>
+          <div class="metric-tip" id="tip-gmroi">每 1 元库存资金一年赚回的毛利</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="af-inner">
+      <div>
+        <strong>春日供应链学堂 · Supply Chain Atlas</strong> — 由 <a href="../?from=supply-chain" class="af-link">阿来爱生活</a> × 夏音 持续免费维护。一切行为，都是为了更好的生活。
+      </div>
+      <div class="af-links">
+        <a href="../lean/" class="af-link">阿来精益学堂 ↗</a>
+        <a href="../?from=supply-chain" class="af-link">返回主站</a>
+        <a href="https://github.com/Lai0302/Lai0302.github.io" target="_blank" rel="noopener noreferrer" class="af-link">GitHub 源码 ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="modal-backdrop">
+    <div class="modal">
+      <button type="button" class="modal-close" id="modal-close">✕ 关闭</button>
+      <div id="modal-content" class="article-body"></div>
+    </div>
+  </div>
+
+  <script src="./kb-data.js"></script>
+  <script>
+    const DATA = window.KB_DATA;
+    const STORAGE_KEY = 'alai_supply_chain_atlas_done_v1';
+    let completed = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]'));
+    let currentTab = 'story';
+    let selectedModuleId = '';
+
+    // Outfit switcher
+    document.querySelectorAll('.outfit-dot').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('.outfit-dot').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('xiayinImg').src = `./assets/${btn.dataset.outfit}.jpg`;
+      };
+    });
+
+    // Populate industry filter
+    const indSel = document.getElementById('industry-filter');
+    (DATA.taxonomy.industryTags || []).forEach(tag => {
+      const opt = document.createElement('option');
+      opt.value = tag;
+      opt.textContent = tag;
+      indSel.appendChild(opt);
+    });
+
+    // Build interactive MiniMap hub strip
+    function renderMiniMap() {
+      const strip = document.getElementById('hubStrip');
+      strip.innerHTML = '';
+      DATA.taxonomy.modules.forEach(mod => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        const isBlue = mod.themeColor === '#6CA9D8';
+        btn.className = `hub-btn ${isBlue ? 'blue' : ''} ${selectedModuleId === mod.id ? 'active' : ''}`;
+        const shortTitle = mod.name.replace(/（.*?）/g, '');
+        btn.innerHTML = `
+          <span class="hub-code">${mod.id} · ${mod.scorProcess}</span>
+          <span class="hub-name">${shortTitle}</span>
+          <span class="hub-count">${mod.nodes.length} 节点</span>
+        `;
+        btn.onclick = () => {
+          selectedModuleId = selectedModuleId === mod.id ? '' : mod.id;
+          if (selectedModuleId && currentTab !== 'encyclopedia') {
+            switchTab('encyclopedia');
+          } else {
+            renderMiniMap();
+            renderCatalog();
+          }
+        };
+        strip.appendChild(btn);
+      });
+    }
+
+    function saveCompleted() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...completed]));
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const total = DATA.taxonomy.totalNodes;
+      const count = completed.size;
+      document.getElementById('topProgBadge').textContent = `${count} / ${total} 节点`;
+      document.getElementById('progress-label').textContent = `🌱 我的春日发芽进度：已点亮 ${count} / ${total} 节点`;
+      document.getElementById('published-label').textContent = `当前已精编上线：${DATA.publishedCount} 篇完整词条（持续更新）`;
+      document.getElementById('progress-fill').style.width = `${Math.max(2, (count / total) * 100)}%`;
+    }
+
+    function simpleMdToHtml(md) {
+      let html = md
+        .replace(/^### (.*$)/gim, '<h3>$1</h3>')
+        .replace(/^## (.*$)/gim, '<h2>$1</h2>')
+        .replace(/^# (.*$)/gim, '<h1>$1</h1>')
+        .replace(/^> (.*$)/gim, '<blockquote>$1</blockquote>')
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/`([^`]+)`/g, '<code>$1</code>')
+        .replace(/^- (.*$)/gim, '<li>$1</li>')
+        .replace(/^(\d+)\. (.*$)/gim, '<li>$2</li>')
+        .replace(/\$\$([\s\S]*?)\$\$/g, '<div style="background:#EEF5F0;padding:10px 14px;border-radius:10px;font-family:var(--mono);margin:10px 0;font-weight:700;color:#2F5E85;overflow-x:auto;">$1</div>')
+        .replace(/\n\n/g, '</p><p>');
+      return `<p>${html}</p>`;
+    }
+
+    function openNodeModal(node, mod) {
+      const article = DATA.articles[node.id];
+      const isDone = completed.has(node.id);
+      const modalContent = document.getElementById('modal-content');
+
+      if (article) {
+        modalContent.innerHTML = `
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <span class="node-id">${node.id}</span>
+            <span class="badge badge-lv">${node.level}</span>
+            ${node.season1Ep ? `<span class="badge badge-ep">🎬 ${node.season1Ep}</span>` : ''}
+            <span class="badge badge-pub">✨ 已精编上线</span>
+          </div>
+          ${simpleMdToHtml(article.markdown)}
+          <div class="action-row">
+            <button type="button" class="btn-primary" id="toggle-done-btn">${isDone ? '✓ 已点亮嫩芽（点击取消）' : '🌱 学完打卡 · 点亮这颗嫩芽'}</button>
+          </div>
+        `;
+      } else {
+        modalContent.innerHTML = `
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <span class="node-id">${node.id}</span>
+            <span class="badge badge-lv">${node.level}</span>
+            ${node.season1Ep ? `<span class="badge badge-ep">🎬 ${node.season1Ep}</span>` : ''}
+          </div>
+          <h1>${node.title}</h1>
+          <p style="color:var(--dim);margin-bottom:16px;">${node.enTitle} · 所属模块：${mod.name}</p>
+          <blockquote><strong>⚡ 一线高频痛点切入：</strong>${node.pitfallAngle}</blockquote>
+          <p><strong>🌍 中外标杆：</strong>${(node.benchmarks || ['待补充']).join(' · ')}</p>
+          <p><strong>🏭 适配行业：</strong>${(node.industries || []).join(' / ')}</p>
+          <p><strong>🔗 前置知识节点：</strong>${(node.prerequisites && node.prerequisites.length) ? node.prerequisites.join('、') : '零基础可直接学习'}</p>
+          <p style="margin-top:12px;color:var(--dim);font-size:13.5px;">本节点已纳入「阿来爱生活 × 夏音」108 节点持续更新排期，完整故事、微沙盘与双画幅视频正在陆续精编中。</p>
+          <div class="action-row">
+            <button type="button" class="btn-primary" id="toggle-done-btn">${isDone ? '✓ 已点亮嫩芽' : '🌱 标记为已掌握'}</button>
+          </div>
+        `;
+      }
+
+      document.getElementById('modal-backdrop').classList.add('open');
+      setTimeout(() => {
+        const doneBtn = document.getElementById('toggle-done-btn');
+        if (doneBtn) {
+          doneBtn.onclick = () => {
+            if (completed.has(node.id)) completed.delete(node.id);
+            else completed.add(node.id);
+            saveCompleted();
+            renderCatalog();
+            openNodeModal(node, mod);
+          };
+        }
+      }, 0);
+    }
+
+    function matchFilters(n, q, lv, ind, formulaOnly, pubOnly) {
+      if (lv && n.level !== lv) return false;
+      if (ind && !(n.industries || []).includes(ind)) return false;
+      if (formulaOnly && !n.hasFormula) return false;
+      if (pubOnly && !DATA.articles[n.id]) return false;
+      if (q) {
+        const hay = `${n.id} ${n.title} ${n.enTitle} ${(n.benchmarks||[]).join(' ')} ${n.pitfallAngle||''}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    }
+
+    function createNodeCard(node, mod) {
+      const card = document.createElement('div');
+      const isPub = Boolean(DATA.articles[node.id]);
+      const isDone = completed.has(node.id);
+      card.className = `node-card ${isPub ? 'published' : ''} ${isDone ? 'completed' : ''}`;
+      card.innerHTML = `
+        <div class="node-top">
+          <span class="node-id">${node.id}</span>
+          <div class="badges">
+            ${node.season1Ep ? `<span class="badge badge-ep">🎬 ${node.season1Ep}</span>` : ''}
+            <span class="badge badge-lv">${node.level}</span>
+            ${node.hasFormula ? `<span class="badge badge-lv">📐 公式</span>` : ''}
+            ${isPub ? `<span class="badge badge-pub">可读</span>` : ''}
+            ${isDone ? `<span class="badge badge-done">🌱 已点亮</span>` : ''}
+          </div>
+        </div>
+        <div class="node-title">${node.title}</div>
+        <div class="node-en">${node.enTitle}</div>
+        <div class="node-pitfall">⚡ ${node.pitfallAngle}</div>
+        <div class="node-tags">
+          ${(node.industries || []).slice(0, 3).map(t => `<span class="tag">${t}</span>`).join('')}
+        </div>
+      `;
+      card.onclick = () => openNodeModal(node, mod);
+      return card;
+    }
+
+    function renderCatalog() {
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
+      const lv = document.getElementById('level-filter').value;
+      const ind = document.getElementById('industry-filter').value;
+      const formulaOnly = document.getElementById('formula-only').checked;
+      const pubOnly = document.getElementById('published-only').checked;
+      const container = document.getElementById('modules-container');
+      container.innerHTML = '';
+
+      if (currentTab === 'story') {
+        const epNodes = [];
+        DATA.taxonomy.modules.forEach(mod => {
+          mod.nodes.forEach(n => { if (n.season1Ep) epNodes.push({ node: n, mod }); });
+        });
+        epNodes.sort((a, b) => a.node.season1Ep.localeCompare(b.node.season1Ep));
+        const filtered = epNodes.filter(({ node }) => matchFilters(node, q, lv, ind, formulaOnly, pubOnly));
+        const block = document.createElement('div');
+        block.className = 'module-block';
+        block.innerHTML = `<div class="module-header"><div class="module-title"><span class="module-dot" style="background:var(--green)"></span>第一季 12 集因果故事主线（春日咖啡馆 → 便携咖啡机 → 全球 Tim Cook）</div><div class="module-meta">共 ${filtered.length} 集</div></div>`;
+        const grid = document.createElement('div');
+        grid.className = 'node-grid';
+        filtered.forEach(({ node, mod }) => grid.appendChild(createNodeCard(node, mod)));
+        block.appendChild(grid);
+        container.appendChild(block);
+        return;
+      }
+
+      DATA.taxonomy.modules.forEach(mod => {
+        if (selectedModuleId && mod.id !== selectedModuleId) return;
+        const filtered = mod.nodes.filter(n => matchFilters(n, q, lv, ind, formulaOnly, pubOnly));
+        if (!filtered.length) return;
+        const block = document.createElement('div');
+        block.className = 'module-block';
+        block.innerHTML = `<div class="module-header"><div class="module-title"><span class="module-dot" style="background:${mod.themeColor}"></span>${mod.id}｜${mod.name}</div><div class="module-meta">SCOR DS: ${mod.scorProcess} · ${filtered.length} 节点</div></div>`;
+        const grid = document.createElement('div');
+        grid.className = 'node-grid';
+        filtered.forEach(n => grid.appendChild(createNodeCard(n, mod)));
+        block.appendChild(grid);
+        container.appendChild(block);
+      });
+    }
+
+    function recalc() {
+      const D = parseFloat(document.getElementById('c-d').value) || 0;
+      const sd = parseFloat(document.getElementById('c-sd').value) || 0;
+      const L = parseFloat(document.getElementById('c-l').value) || 0;
+      const sl = parseFloat(document.getElementById('c-sl').value) || 0;
+      const Z = parseFloat(document.getElementById('c-z').value) || 1.65;
+      const inv = parseFloat(document.getElementById('c-inv').value) || 1;
+      const cogs = parseFloat(document.getElementById('c-cogs').value) || 1;
+      const gm = (parseFloat(document.getElementById('c-gm').value) || 40) / 100;
+
+      const ss = Z * Math.sqrt(L * sd * sd + D * D * sl * sl);
+      const turnover = cogs / inv;
+      const dio = 365 / turnover;
+      const annualMargin = (cogs / (1 - gm)) * gm;
+      const gmroi = annualMargin / inv;
+
+      document.getElementById('res-ss').textContent = `${Math.ceil(ss)} 件`;
+      document.getElementById('res-dio').textContent = `${dio.toFixed(1)} 天`;
+      document.getElementById('tip-dio').textContent = dio <= 10
+        ? '🌱 顶级流转！接近 Tim Cook 鲜奶级效率'
+        : dio <= 35
+        ? '🌤️ 健康区间，继续缩短提前期 L 还能释放现金流'
+        : '⚠️ 偏慢！建议排查滞销 SKU 与提前期 L';
+      document.getElementById('res-gmroi').textContent = `${gmroi.toFixed(2)}x`;
+      document.getElementById('tip-gmroi').textContent = `每 1 元库存资金一年赚回 ${gmroi.toFixed(2)} 元毛利（年周转 ${turnover.toFixed(1)} 次）`;
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      document.querySelectorAll('.tb-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+      const isCalc = tab === 'calculator';
+      document.getElementById('catalog-view').style.display = isCalc ? 'none' : 'block';
+      document.getElementById('minimapSection').style.display = isCalc ? 'none' : 'block';
+      document.getElementById('calculator-view').classList.toggle('active', isCalc);
+      renderMiniMap();
+      if (!isCalc) renderCatalog();
+    }
+
+    document.querySelectorAll('.tb-tab').forEach(btn => {
+      btn.onclick = () => switchTab(btn.dataset.tab);
+    });
+    document.getElementById('brandHomeBtn').onclick = () => {
+      selectedModuleId = '';
+      switchTab('story');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    ['search-input', 'level-filter', 'industry-filter', 'formula-only', 'published-only'].forEach(id => {
+      document.getElementById(id).addEventListener('input', renderCatalog);
+      document.getElementById(id).addEventListener('change', renderCatalog);
+    });
+    ['c-d', 'c-sd', 'c-l', 'c-sl', 'c-z', 'c-inv', 'c-cogs', 'c-gm'].forEach(id => {
+      document.getElementById(id).addEventListener('input', recalc);
+      document.getElementById(id).addEventListener('change', recalc);
+    });
+    document.getElementById('modal-close').onclick = () => document.getElementById('modal-backdrop').classList.remove('open');
+    document.getElementById('modal-backdrop').onclick = (e) => {
+      if (e.target.id === 'modal-backdrop') document.getElementById('modal-backdrop').classList.remove('open');
+    };
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') document.getElementById('modal-backdrop').classList.remove('open');
+    });
+
+    updateProgress();
+    renderMiniMap();
+    renderCatalog();
+    recalc();
+  </script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1050" width="1680" height="1050">
+  <defs>
+    <linearGradient id="scHero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F2FAF4"/>
+      <stop offset="100%" stop-color="#EAF4FC"/>
+    </linearGradient>
+    <linearGradient id="scBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2E9E6B"/>
+      <stop offset="100%" stop-color="#6CA9D8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1680" height="1050" fill="#F8FAF6"/>
+  <!-- Browser Chrome -->
+  <rect width="1680" height="58" fill="#F1F7EF"/>
+  <line x1="0" y1="58" x2="1680" y2="58" stroke="#DCE8D9" stroke-width="1.5"/>
+  <circle cx="32" cy="29" r="7" fill="#F87171"/>
+  <circle cx="56" cy="29" r="7" fill="#FBBF24"/>
+  <circle cx="80" cy="29" r="7" fill="#34D399"/>
+  <rect x="530" y="13" width="620" height="32" rx="16" fill="#FFFFFF" stroke="#DCE8D9"/>
+  <text x="840" y="34" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#5D7266">lai0302.github.io/supply-chain/ · 春日供应链学堂 Supply Chain Atlas</text>
+
+  <!-- Hero Banner -->
+  <rect x="64" y="88" width="1552" height="218" rx="28" fill="url(#scHero)" stroke="#DCE8D9" stroke-width="1.8"/>
+  <!-- Mascot badge placeholder -->
+  <rect x="98" y="122" width="146" height="146" rx="26" fill="#FAF8F3" stroke="#84B896" stroke-width="4"/>
+  <circle cx="171" cy="182" r="40" fill="#F3E5D8"/>
+  <path d="M138 175 Q171 130 204 175" fill="#E8D2BD"/>
+  <circle cx="158" cy="186" r="6" fill="#6E4427"/>
+  <circle cx="184" cy="186" r="6" fill="#6E4427"/>
+  <path d="M164 202 Q171 208 178 202" fill="none" stroke="#6E4427" stroke-width="3" stroke-linecap="round"/>
+  <rect x="122" y="236" width="98" height="22" rx="11" fill="#2E9E6B"/>
+  <text x="171" y="251" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">夏音 · Live2D</text>
+
+  <rect x="276" y="116" width="380" height="32" rx="16" fill="#EAF6EF"/>
+  <text x="466" y="137" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="800" fill="#1F7A50">✿ 阿来爱生活 × 夏音 · SCOR DS &amp; APICS 108 节点</text>
+  <text x="276" y="196" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="40" font-weight="900" fill="#1B2A22">从春日咖啡馆出发，像 Tim Cook 一样思考供应链</text>
+  <text x="276" y="236" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" fill="#5A6E62">9 大行业模块 · 12 集因果故事养成 · 两难微沙盘 · 鲜奶库存与 GMROI 算账计算器</text>
+  <rect x="276" y="258" width="980" height="12" rx="6" fill="#E3ECE6"/>
+  <rect x="276" y="258" width="310" height="12" rx="6" fill="url(#scBar)"/>
+  <rect x="1352" y="160" width="228" height="54" rx="27" fill="#2E9E6B"/>
+  <text x="1466" y="194" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">开启 108 节点探索 →</text>
+
+  <!-- Left: Interactive Supply Chain MiniMap + 9 Modules -->
+  <g transform="translate(64, 336)">
+    <rect width="980" height="270" rx="24" fill="#FFFFFF" stroke="#DCE8D9" stroke-width="1.5"/>
+    <text x="32" y="46" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="22" font-weight="900" fill="#1B2A22">🗺️ 春日供应链全景地图 · 9 大 SCOR DS 有机模块</text>
+    <line x1="110" y1="126" x2="870" y2="126" stroke="#DCE6DF" stroke-width="5" stroke-dasharray="10 10"/>
+    <path d="M 490 212 Q 300 202 110 126" fill="none" stroke="#84B896" stroke-width="4.5"/>
+    <path d="M 490 212 Q 610 198 680 126" fill="none" stroke="#6CA9D8" stroke-width="4.5"/>
+    <path d="M 490 212 Q 680 202 870 126" fill="none" stroke="#84B896" stroke-width="4.5"/>
+
+    <circle cx="110" cy="126" r="28" fill="#EAF6EF" stroke="#2E9E6B" stroke-width="3"/>
+    <text x="110" y="176" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="15" font-weight="800" fill="#1B2A22">Plan 计划</text>
+    <circle cx="300" cy="126" r="28" fill="#EAF6EF" stroke="#237A50" stroke-width="3"/>
+    <text x="300" y="176" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="15" font-weight="800" fill="#1B2A22">Source 采购</text>
+    <circle cx="490" cy="126" r="28" fill="#FDF3EA" stroke="#E79A5E" stroke-width="3"/>
+    <text x="490" y="176" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="15" font-weight="800" fill="#1B2A22">Make 制造</text>
+    <circle cx="680" cy="126" r="32" fill="#E8F4FC" stroke="#3B82C4" stroke-width="3.5"/>
+    <text x="680" y="176" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="15" font-weight="800" fill="#2F5E85">Deliver 晴空蓝物流</text>
+    <circle cx="870" cy="126" r="28" fill="#EAF6EF" stroke="#2E9E6B" stroke-width="3"/>
+    <text x="870" y="176" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="15" font-weight="800" fill="#1B2A22">Order 全渠道</text>
+
+    <circle cx="490" cy="212" r="28" fill="#D66853"/>
+    <text x="490" y="255" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="15" font-weight="900" fill="#D66853">库存与现金暗河 · Tim Cook 鲜奶论</text>
+
+    <!-- Bottom 4 Episode Cards -->
+    <g transform="translate(0, 294)">
+      <rect width="232" height="356" rx="22" fill="#FFFFFF" stroke="#84B896" stroke-width="2"/>
+      <rect x="20" y="22" width="84" height="26" rx="13" fill="#EAF6EF"/>
+      <text x="62" y="40" text-anchor="middle" font-family="'SF Mono', monospace" font-size="12" font-weight="800" fill="#237A50">EP01 · Lv.1</text>
+      <text x="20" y="84" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="21" font-weight="900" fill="#1B2A22">供应链四大流</text>
+      <text x="20" y="114" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" fill="#5A6E62">商流 · 物流 · 信息流 · 资金流</text>
+      <rect x="20" y="140" width="192" height="84" rx="14" fill="#FDF3EA"/>
+      <text x="34" y="172" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13.5" font-weight="700" fill="#9A5325">一杯 22 元拿铁，背后</text>
+      <text x="34" y="198" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13.5" font-weight="700" fill="#9A5325">如何动用 4 个国家？</text>
+      <rect x="20" y="294" width="192" height="40" rx="20" fill="#EAF6EF"/>
+      <text x="116" y="319" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="800" fill="#237A50">已精编上线 · 可读</text>
+
+      <rect x="249" width="232" height="356" rx="22" fill="#FFFFFF" stroke="#2E9E6B" stroke-width="2.5"/>
+      <rect x="269" y="22" width="84" height="26" rx="13" fill="#FDF3EA"/>
+      <text x="311" y="40" text-anchor="middle" font-family="'SF Mono', monospace" font-size="12" font-weight="800" fill="#C96A29">EP02 · 旗舰</text>
+      <text x="269" y="84" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="21" font-weight="900" fill="#1B2A22">Tim Cook 鲜奶论</text>
+      <text x="269" y="114" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" fill="#5A6E62">安全库存 · DIO · GMROI</text>
+      <rect x="269" y="140" width="192" height="84" rx="14" fill="#EAF6EF"/>
+      <text x="283" y="172" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13.5" font-weight="700" fill="#237A50">苹果库存 30 天 → 5 天</text>
+      <text x="283" y="198" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13.5" font-weight="700" fill="#237A50">对照瑞幸 AI 自动订货</text>
+      <rect x="269" y="294" width="192" height="40" rx="20" fill="#2E9E6B"/>
+      <text x="365" y="319" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">含 3 选 1 微沙盘 →</text>
+
+      <rect x="498" width="232" height="356" rx="22" fill="#FFFFFF" stroke="#84B896" stroke-width="2"/>
+      <rect x="518" y="22" width="84" height="26" rx="13" fill="#EAF6EF"/>
+      <text x="560" y="40" text-anchor="middle" font-family="'SF Mono', monospace" font-size="12" font-weight="800" fill="#237A50">EP03 · Lv.2</text>
+      <text x="518" y="84" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="21" font-weight="900" fill="#1B2A22">牛鞭效应揭秘</text>
+      <text x="518" y="114" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" fill="#5A6E62">Bullwhip Effect · POS</text>
+      <rect x="518" y="140" width="192" height="84" rx="14" fill="#FDF3EA"/>
+      <text x="532" y="172" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13.5" font-weight="700" fill="#9A5325">门店只多卖 20%，为何</text>
+      <text x="532" y="198" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13.5" font-weight="700" fill="#9A5325">上游工厂爆仓 250%？</text>
+      <rect x="518" y="294" width="192" height="40" rx="20" fill="#EAF6EF"/>
+      <text x="614" y="319" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="800" fill="#237A50">已精编上线 · 可读</text>
+
+      <rect x="747" width="233" height="356" rx="22" fill="#FFFFFF" stroke="#6CA9D8" stroke-width="2.5"/>
+      <rect x="767" y="22" width="96" height="26" rx="13" fill="#E8F4FC"/>
+      <text x="815" y="40" text-anchor="middle" font-family="'SF Mono', monospace" font-size="12" font-weight="800" fill="#2F5E85">EP04 · 晴空蓝</text>
+      <text x="767" y="84" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="21" font-weight="900" fill="#1B2A22">冷链生死时速</text>
+      <text x="767" y="114" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" fill="#2F5E85">3T 原则 · IoT 温控</text>
+      <rect x="767" y="140" width="193" height="84" rx="14" fill="#E8F4FC"/>
+      <text x="781" y="172" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13.5" font-weight="700" fill="#2F5E85">高了 4 度整车鲜奶报废</text>
+      <text x="781" y="198" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13.5" font-weight="700" fill="#2F5E85">蜜雪冰城 × 顺丰冷运</text>
+      <rect x="767" y="294" width="193" height="40" rx="20" fill="#3B82C4"/>
+      <text x="863" y="319" text-anchor="middle" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">晴空蓝物流首秀 →</text>
+    </g>
+  </g>
+
+  <!-- Right: Interactive Calculator & Benchmarks -->
+  <g transform="translate(1072, 336)">
+    <rect width="544" height="650" rx="26" fill="#FFFFFF" stroke="#6CA9D8" stroke-width="2"/>
+    <text x="32" y="52" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="22" font-weight="900" fill="#2F5E85">🥛 在线鲜奶库存 &amp; GMROI 计算器</text>
+    <text x="32" y="82" font-family="'SF Mono', monospace" font-size="14" font-weight="700" fill="#65756C">SS = Z × √(L·σ_D² + D̄²·σ_L²)</text>
+
+    <rect x="32" y="108" width="480" height="126" rx="18" fill="#EAF6EF" stroke="#84B896" stroke-width="1.5"/>
+    <text x="54" y="142" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="15" font-weight="700" fill="#5A6E62">推荐动态安全库存（95% 服务水平）</text>
+    <text x="54" y="196" font-family="'SF Mono', monospace" font-size="44" font-weight="900" fill="#237A50">31 件</text>
+    <text x="200" y="192" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" fill="#485B50">同时抵御销量波动 + 交期延误</text>
+
+    <rect x="32" y="252" width="480" height="126" rx="18" fill="#E8F4FC" stroke="#6CA9D8" stroke-width="1.5"/>
+    <text x="54" y="286" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="15" font-weight="700" fill="#2F5E85">库存周转天数（DIO）对照苹果</text>
+    <text x="54" y="340" font-family="'SF Mono', monospace" font-size="44" font-weight="900" fill="#2F5E85">5.0 天</text>
+    <text x="210" y="336" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" fill="#2F5E85">Tim Cook 鲜奶级极速流转</text>
+
+    <rect x="32" y="396" width="480" height="126" rx="18" fill="#FDF3EA" stroke="#E79A5E" stroke-width="1.5"/>
+    <text x="54" y="430" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="15" font-weight="700" fill="#9A5325">库存毛利回报率（GMROI）</text>
+    <text x="54" y="484" font-family="'SF Mono', monospace" font-size="44" font-weight="900" fill="#C96A29">4.87x</text>
+    <text x="205" y="480" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="14" fill="#7C5338">每 1 元库存年赚 4.87 元毛利</text>
+
+    <rect x="32" y="544" width="480" height="74" rx="16" fill="#F8FAF6" stroke="#DCE6DF"/>
+    <text x="54" y="576" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="15" font-weight="800" fill="#1B2A22">🌍 中外标杆全景对照库</text>
+    <text x="54" y="602" font-family="'PingFang SC', 'Noto Sans SC', sans-serif" font-size="13.5" fill="#5A6E62">Apple · 丰田 · 亚马逊 · Zara · 瑞幸 · 蜜雪冰城 · 山姆 · 顺丰</text>
+  </g>
+</svg>
